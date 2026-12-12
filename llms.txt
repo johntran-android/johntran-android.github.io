@@ -1,6 +1,6 @@
-# Anh Tran (GitHub: johntran-android)
+# Learning Lab (GitHub: johntran-android)
 
-> Self-taught engineer from Vietnam rebuilding the mathematical foundations of AI/ML from first principles, and building the learning tools he uses every day. Previously shipped Android apps with 1M+ downloads.
+> Self-taught engineer rebuilding the mathematical foundations of AI/ML from first principles, and building the learning tools he uses every day.
 
 ## Summary
 - Learning method: Feynman-style active explanation. Read a small piece, pause, explain it in his own words, get AI feedback on the explanation, teach it on video, review it later.
@@ -21,7 +21,6 @@
 - Deep-Math-For-AI (public repo): raw learning notes from 19 courses. https://github.com/johntran-android/Deep-Math-For-AI
 - ML Foundations Map (web, Nov 2026; in Vietnamese): interactive 3D/2D map of 233 topics from the tables of contents of Bishop PRML, Casella & Berger and Nocedal & Wright plus calculus and linear algebra, joined by 405 prerequisite links; a seven-stage learning order; each topic links to his video lessons and public notes. https://johntran-android.github.io/ml-map/
 - Math Lab (web, Sep 2026): 105 interactive Vietnamese math illustrations. https://studyboard-math-lab.limeanorange.chatgpt.site
-- Sentence Master (Android, 2018-now; Java): sentence-based language learning in 30+ languages, 1M+ downloads, ~45 app flavors from one white-label codebase with fastlane CI/CD. https://play.google.com/store/apps/details?id=com.hungdaovuong.sentencemaster.en
 
 ## Skills shown by the work
 Linear algebra, probability, statistical inference, optimization, ML foundations; TypeScript/React, React Native/Expo, Java/Android, Firebase (Firestore, Functions, Storage, Auth), LLM integration (Gemini), YouTube/GitHub APIs, release automation (fastlane, Play Console).

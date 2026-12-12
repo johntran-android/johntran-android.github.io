@@ -1,5 +1,5 @@
 {
- "name": "Anh Tran",
+ "name": "johntran-android",
  "github": "johntran-android",
  "updated": "2026-11",
  "headline": "Self-taught engineer rebuilding the math under AI from first principles and building the learning tools he uses daily.",
@@ -17,8 +17,7 @@
   "public_notes": "~12500",
   "courses": 19,
   "formula_cards": 797,
-  "videos": "40+",
-  "sentence_master_downloads": "1M+"
+  "videos": "40+"
  },
  "learning": {
   "covered": [
@@ -104,17 +103,6 @@
    "platform": "web",
    "since": "2026-09",
    "url": "https://studyboard-math-lab.limeanorange.chatgpt.site"
-  },
-  {
-   "name": "Sentence Master",
-   "platform": "Android",
-   "since": "2018",
-   "stack": [
-    "Java",
-    "Play Asset Delivery",
-    "fastlane"
-   ],
-   "url": "https://play.google.com/store/apps/details?id=com.hungdaovuong.sentencemaster.en"
   }
  ],
  "links": {
