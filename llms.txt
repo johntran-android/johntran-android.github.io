@@ -23,7 +23,7 @@
 - Math Lab (web, Sep 2026): 105 interactive Vietnamese math illustrations. https://studyboard-math-lab.limeanorange.chatgpt.site
 
 ## Skills shown by the work
-Linear algebra, probability, statistical inference, optimization, ML foundations; TypeScript/React, React Native/Expo, Java/Android, Firebase (Firestore, Functions, Storage, Auth), LLM integration (Gemini), YouTube/GitHub APIs, release automation (fastlane, Play Console).
+Linear algebra, probability, statistical inference, optimization, ML foundations.
 
 ## Links
 - GitHub: https://github.com/johntran-android
