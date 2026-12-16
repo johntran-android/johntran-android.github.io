@@ -691,7 +691,7 @@ freshV.sort((a, b) => b.up - a.up);
 const FRESHN = new Set(freshV.map(f => nodeOf(f.t, f.leaf)).filter(Boolean));
 const ddmm = ms => { const d = new Date(ms); return `${d.getDate()}/${d.getMonth() + 1}`; };
 const FRESH = freshV.length ? `<div class="fresh"><div class="fh"><span class="frd"></span>Video mới · 7 ngày qua <b>${freshV.length}</b></div><ul>${freshV.slice(0, 8).map(f => { const id = nodeOf(f.t, f.leaf); return id ? `<li><button type="button" class="fv" data-fv="${id}" title="Bay tới bài này trên bản đồ"><span class="vdot">${PLAY}</span><span class="ft">${esc(f.title)}<small>${ddmm(f.up)} · ${esc(byId[id].t)}</small></span></button></li>` : ''; }).join('')}</ul>${freshV.length > 8 ? `<div class="covs">… và ${freshV.length - 8} video khác</div>` : ''}</div>` : '';
-const COV = `<div class="cov"><div class="covt"><b>Video đã phủ ${withVid}/${N.length} ${UNIT}</b><span>${covPct}%</span></div><div class="prog"><i style="width:${covPct}%"></i></div><div class="covs">Tổng <b>${nVid}</b> video${liveWeek ? ` · <b>+${liveWeek}</b> trong 7 ngày qua` : ''}. Quay thêm video cho bài đã có video thì tổng tăng, % phủ giữ nguyên.</div></div>${FRESH}`;
+const COV = `<div class="cov"><div class="covt"><b>Video đã phủ ${withVid}/${N.length} ${UNIT}</b><span>${covPct}%</span></div><div class="prog"><i style="width:${covPct}%"></i></div><div class="covs">Tổng <b>${nVid}</b> video${liveWeek ? ` · <b>+${liveWeek}</b> trong 7 ngày qua` : ''}. Quay thêm video cho bài đã có video thì tổng tăng, % phủ giữ nguyên.</div></div>`;
 
 // ---- the visitor's own progress: which topics they already understand (kept in this browser only)
 const LV = D.leaves || Object.fromEntries(D.nodes.map(n => [n.id, [n.id]]));
