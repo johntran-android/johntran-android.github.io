@@ -445,7 +445,7 @@ async function loadLive() {
   };
   const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 4000);
   const got = await Promise.all(Object.entries(LIVE).map(([k, f]) =>
-    fetch(`https://raw.githubusercontent.com/johntran-android/StudyBoard-Publish/main/${f}/_manifest.json`, { signal: ctl.signal, cache: 'no-cache' })
+    fetch(`https://raw.githubusercontent.com/johntran-android/Learning-AI-From-Math/main/${f}/_manifest.json`, { signal: ctl.signal, cache: 'no-cache' })
       .then(r => r.ok ? r.json() : null).then(m => [k, (m && m.videos) || []]).catch(() => [k, []])));
   clearTimeout(timer);
   const now = Date.now(), vidTopic = {}, vidLeaf = {};
@@ -497,7 +497,7 @@ const DOM = { C:'Giải tích', L:'Đại số tuyến tính', P:'Xác suất', 
 const ST = { taught:'Có video', read:'Có ghi chú', ahead:'Chưa có tài liệu' };   // what a visitor can open for this topic
 const MK = { taught:'▶\uFE0E', read:'✎', ahead:'○' };
 const DI = { C:0, L:1, P:2, S:3, O:4, M:5 };
-const REPO = 'https://github.com/johntran-android/StudyBoard-Publish/blob/main/';
+const REPO = 'https://github.com/johntran-android/Learning-AI-From-Math/blob/main/';
 // written chapters (notes + the author's videos + figures), served next to the map under bai/; keyed by level-2 topic
 const ART_BASE = window.NM_EMBED ? 'bai/' : 'https://johntran-android.github.io/ml-map/bai/';
 const ART = (u, t, s) => ({ u, t, s });
