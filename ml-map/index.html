@@ -417,8 +417,12 @@ const D = {"nodes": [{"id": "C.lim", "d": "C", "t": "Giới hạn & liên tục"
 // into each notebook's _manifest.json on GitHub. Read them at load, so a new video appears here
 // without rebuilding the page. Videos already placed by hand keep their topic; new ones go to the
 // topic of the book section they were recorded in. Offline or slow → the built-in list is used.
-const LIVE = { ST: 'stat110_havard', PR: 'pattern_recognition_machine_learning_cbishop', CB: 'statistical_inference_casella', NW: 'numerical_optimization_jnocedal', MIT: 'mit1806_gstrang' };
-const LIVE_BOOK = { ST: 'Stat 110', PR: 'Bishop', CB: 'Casella', NW: 'Nocedal', MIT: 'MIT 18.06' };
+const LIVE = { ST: 'stat110_havard', PR: 'pattern_recognition_machine_learning_cbishop', CB: 'statistical_inference_casella', NW: 'numerical_optimization_jnocedal', MIT: 'mit1806_gstrang', CS: 'cs229_stanford' };
+const LIVE_BOOK = { ST: 'Stat 110', PR: 'Bishop', CB: 'Casella', NW: 'Nocedal', MIT: 'MIT 18.06', CS: 'CS229' };
+// CS229 lecture notes have their own numbering: each section (or video) → the matching subsection of Bishop
+const CS_SEC = [[/^section\s+2\.3|newton/i, 'PR4.3.3'], [/^2\.1/, 'PR4.3.2'], [/^1\.1/, 'PR3.1.3'], [/^(section\s+)?1\.[23]/i, 'PR3.1.1'], [/^1\s/, 'PR3.1.1']];
+const CS_VID = { 'joRr5-iQwSc': 'PR3.1.2', 'TxZgQQbUmhA': 'PR4.3.3', 'G3GpchlN0EI': 'PR4.3.2' };
+const csLeaf = v => CS_VID[v.id] || ((v.at || []).map(h => (CS_SEC.find(([r]) => r.test(String(h).trim())) || [])[1]).find(Boolean)) || null;
 const MIT_LEC = { 1:'L.vec', 2:'L.elim', 3:'L.matmul', 4:'L.elim', 5:'L.transpose', 6:'L.subsp', 7:'L.rank', 8:'L.rank', 9:'L.indep', 10:'L.subsp', 11:'L.subsp', 12:'L.subsp',
   14:'L.ortho', 15:'L.proj', 16:'L.lsq', 17:'L.gs', 18:'L.det', 19:'L.det', 20:'L.det', 21:'L.eig', 22:'L.eig', 25:'L.sym', 27:'L.psd', 28:'L.psd', 29:'L.svd', 30:'L.chbasis', 31:'L.chbasis', 33:'L.pinv' };
 const FRESH_MS = 7 * 864e5;
@@ -464,7 +468,7 @@ async function loadLive() {
     if (k === 'MIT') { const ls = (v.at || []).map(h => /lecture\s+(\d+)/i.exec(h)).filter(Boolean).map(m => +m[1]); if (ls.length) mitLec[v.id] = ls; }
     let t = vidTopic[v.id];
     if (!have.has(v.id)) {
-      t = place(k, v.at); if (!t) continue;
+      t = k === 'CS' ? (l => { if (!l) return null; const p = l.slice(2).split('.'); for (let i = p.length; i > 0; i--) { const id = 'PR' + p.slice(0, i).join('.'); if (topics.has(id)) return id; } return null; })(csLeaf(v)) : place(k, v.at); if (!t) continue;
       const key = 'x' + v.id;
       D.vids[key] = { id: v.id, t: String(v.title || '').slice(0, 200), b: LIVE_BOOK[k] };
       byT[t].v.unshift(key); have.add(v.id); liveNew++;
@@ -473,7 +477,7 @@ async function loadLive() {
     }
     let leaf = vidLeaf[v.id];
     if (t && !leaf && D.detail) {          // a new video: its subsection from the headings it was recorded under
-      leaf = leafFor(t, v.at); const x = D.detail.find(n => n.id === leaf);
+      leaf = k === 'CS' ? (csLeaf(v) || leafFor(t, v.at)) : leafFor(t, v.at); const x = D.detail.find(n => n.id === leaf);
       if (x) { x.v.unshift('x' + v.id); x.st = 'taught'; vidLeaf[v.id] = leaf; }
     }
     if (recent && t && !freshV.some(f => f.id === v.id)) freshV.push({ id: v.id, title: String(v.title || '').slice(0, 200), t, leaf, up: +v.uploadedAt });
