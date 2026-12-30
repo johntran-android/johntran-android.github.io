@@ -4,14 +4,18 @@
 
 ## Summary
 - Learning method: Feynman-style active explanation. Read a small piece, pause, explain it in his own words, get AI feedback on the explanation, teach it on video, review it later.
-- Scale of effort (Nov 2026): 24,000+ study notes in 29 notebooks; ~12,500 notes and ~17,000 screenshots public on GitHub; 19 courses/textbooks; 797 hand-checked formula cards; 40+ teaching videos in Vietnamese.
+- Scale of effort (Nov 2026): 24,000+ study notes in 29 notebooks; ~12,500 notes and ~17,000 screenshots public on GitHub; 19 courses/textbooks; 797 hand-checked formula cards; 400+ teaching videos in Vietnamese (403 lesson videos on 30 Dec 2026).
 - Dogfooding: every product below was built because he needed it while studying, and he uses all of them daily.
 
 ## Fundamentals studied
-- Covered: MIT 18.01, 18.02, 18.06 (Strang), 18.S096 matrix calculus; Harvard STAT 110; Casella & Berger ch. 1-9; Boyd & Vandenberghe convex optimization (EE364A); Stanford EE263; Andrew Ng ML + Deep Learning Specializations; Stanford CS231n, CS224n; NLP Specialization.
-- Studying now: Nocedal & Wright, Numerical Optimization; Bishop, Pattern Recognition and Machine Learning (recent topics: Hessian of neural networks, Bayesian inference with conjugate priors).
-- Next: Elements of Statistical Learning, CS229, Goodfellow et al.
+- Covered: MIT 18.01, 18.02, 18.06 (Strang), 18.S096 matrix calculus; Harvard STAT 110; Casella & Berger ch. 1-11; Bishop PRML ch. 1-4; Boyd & Vandenberghe convex optimization (EE364A); Stanford EE263; Andrew Ng ML + Deep Learning Specializations; Stanford CS231n, CS224n; NLP Specialization.
+- Studying now: Stanford CS229 (since 9 Dec 2026: chapter 3 of 14, Problem Set 1 part 2 of 5). Alongside: Bishop PRML ch. 5 (neural networks), Nocedal & Wright (numerical optimization), Casella & Berger ch. 12.
+- Next: Stanford CS336 (language models from scratch) in 2027 Q2-Q3, then a small project with an eval set in Q4. Goal for end of 2027: full CS229 + CS336 video series and at least 2 projects.
 - "Covered" means core material worked through, not a claim of mastery.
+
+## Journey (updated nightly)
+- Page: https://johntran-android.github.io/journey/ (what I study now, what comes next, and every chapter finished since 2023, by month and day; Vietnamese and English).
+- Same data, machine-readable: https://johntran-android.github.io/journey/journey.json (milestones with dates, CS229 chapter status with video links, day-by-day items from a study journal kept since Sep 2022).
 
 ## Projects (all built solo)
 - StudyBoard (web, Dec 2025-now; React 19, TypeScript, Firebase, Gemini; 525+ commits): AI-assisted learning system on an infinite mind-map canvas. AI Check of the learner's own explanation, Memory Gym active recall, spaced repetition, PDF reader, cross-notebook links, lesson recording and YouTube upload. https://studyboard.app
@@ -29,3 +33,4 @@ Linear algebra, probability, statistical inference, optimization, ML foundations
 - GitHub: https://github.com/johntran-android
 - YouTube (Vietnamese lessons): https://www.youtube.com/@huongdantuhoctrituenhantao
 - Structured data: profile.json
+- Journey data: journey/journey.json

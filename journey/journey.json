@@ -1,0 +1,6488 @@
+{
+ "about": "Machine-readable copy of https://johntran-android.github.io/journey/ . Rebuilt every night from a daily study journal (since 2022), the YouTube channel and the StudyBoard lecture list. Day items keep the original wording of the journal (Vietnamese/English mix). Milestones are curated and each links to evidence where possible.",
+ "person": {
+  "handle": "johntran-android",
+  "github": "https://github.com/johntran-android",
+  "youtube": "https://www.youtube.com/@huongdantuhoctrituenhantao",
+  "site": "https://johntran-android.github.io/"
+ },
+ "updated": "2026-12-30",
+ "goal_2027": "Full CS229 + CS336 video series and at least 2 projects with an eval set.",
+ "now": {
+  "course": "Stanford CS229",
+  "since": "2026-12-09",
+  "chapters": [
+   {
+    "chapter": "1",
+    "title": "Linear regression",
+    "status": "done",
+    "videos": [
+     "https://youtu.be/9bqQuZJyQdk",
+     "https://youtu.be/sqzGZXxg4dU",
+     "https://youtu.be/7CkjGmaO5UA",
+     "https://youtu.be/kcJ_nArR8b4",
+     "https://youtu.be/joRr5-iQwSc",
+     "https://youtu.be/gmMGJ9dlX0A"
+    ]
+   },
+   {
+    "chapter": "2",
+    "title": "Classification, logistic, Newton",
+    "status": "done",
+    "videos": [
+     "https://youtu.be/sePt1jQv8pE",
+     "https://youtu.be/2ggYVk3DoDo",
+     "https://youtu.be/u9ZkgPTCV8Y"
+    ]
+   },
+   {
+    "chapter": "3",
+    "title": "GLMs, softmax",
+    "status": "now",
+    "videos": [
+     "https://youtu.be/Ix1nGyr6gm4",
+     "https://youtu.be/Y9o39MwRPgE"
+    ]
+   },
+   {
+    "chapter": "4",
+    "title": "Generative models: GDA, Naive Bayes",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "5",
+    "title": "Kernels",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "6",
+    "title": "SVM",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "7",
+    "title": "Deep learning",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "8–9",
+    "title": "Generalization, regularization",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "10–11",
+    "title": "K-means, EM",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "12–13",
+    "title": "PCA, ICA",
+    "status": "todo",
+    "videos": []
+   },
+   {
+    "chapter": "14",
+    "title": "Reinforcement learning",
+    "status": "todo",
+    "videos": []
+   }
+  ],
+  "problem_sets": [
+   {
+    "ps": "PS1",
+    "title": "GLMs, Newton, Poisson",
+    "status": "now",
+    "parts_done": 2,
+    "parts": 5
+   },
+   {
+    "ps": "PS2",
+    "title": "Backprop, kernels, SVM",
+    "status": "todo"
+   },
+   {
+    "ps": "PS3",
+    "title": "K-means, EM, PCA",
+    "status": "todo"
+   }
+  ]
+ },
+ "next": [
+  {
+   "course": "Stanford CS336 (language models from scratch)",
+   "when": "2027-Q2..Q3"
+  },
+  {
+   "project": "small project with a 50-100 question eval set",
+   "when": "2027-Q4"
+  }
+ ],
+ "stats": {
+  "lesson_videos_on_channel": 403,
+  "cs229_videos": 13,
+  "study_journal_since": "2022-09-19"
+ },
+ "milestones": [
+  {
+   "date": "2026-12-28",
+   "subject": "CS229",
+   "major": false,
+   "en": "CS229 moves to chapter 3: generalized linear models, softmax",
+   "vi": "CS229 sang chương 3: mô hình tuyến tính tổng quát, softmax"
+  },
+  {
+   "date": "2026-12-26",
+   "subject": "CS229",
+   "major": true,
+   "en": "First ML algorithm coded from the formula myself: logistic regression with Newton's method (PS1 part b), matches scikit-learn",
+   "vi": "Lần đầu tự code một thuật toán ML từ công thức: logistic regression bằng phương pháp Newton (PS1 câu b), khớp scikit-learn"
+  },
+  {
+   "date": "2026-12-22",
+   "subject": "CS229",
+   "major": false,
+   "en": "CS229 chapter 2 done, Problem Set 1 started",
+   "vi": "CS229 xong chương 2, bắt đầu Problem Set 1"
+  },
+  {
+   "date": "2026-12-09",
+   "subject": "CS229",
+   "major": true,
+   "en": "Started CS229. First video: least squares and MLE",
+   "vi": "Bắt đầu CS229. Video đầu tiên: bình phương tối thiểu và MLE"
+  },
+  {
+   "date": "2026-12-08",
+   "subject": "Bishop",
+   "major": false,
+   "en": "Bishop opens the last part of chapter 5 (5.7, Bayesian neural networks)",
+   "vi": "Bishop mở phần cuối chương 5 (5.7, mạng nơ-ron Bayes)"
+  },
+  {
+   "date": "2026-12-01",
+   "subject": "Nocedal",
+   "major": false,
+   "en": "Nocedal: finished the conjugate gradient video series (chapter 5)",
+   "vi": "Nocedal: xong chuỗi video gradient liên hợp (chương 5)"
+  },
+  {
+   "date": "2026-11-19",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 11 done, on to chapter 12 (regression)",
+   "vi": "Casella xong chương 11, sang chương 12 (hồi quy)"
+  },
+  {
+   "date": "2026-10-19",
+   "subject": "Bishop",
+   "major": false,
+   "en": "Bishop chapter 5 started: neural networks",
+   "vi": "Bishop bắt đầu chương 5: mạng nơ-ron"
+  },
+  {
+   "date": "2026-10-16",
+   "subject": "Bishop",
+   "major": false,
+   "en": "Bishop chapter 4 done: linear models for classification",
+   "vi": "Bishop xong chương 4: mô hình tuyến tính cho phân loại"
+  },
+  {
+   "date": "2026-09-21",
+   "subject": "Nocedal",
+   "major": false,
+   "en": "Nocedal chapter 12 done: theory of constrained optimization",
+   "vi": "Nocedal xong chương 12: lý thuyết tối ưu có ràng buộc"
+  },
+  {
+   "date": "2026-09-03",
+   "subject": "StudyBoard",
+   "major": true,
+   "en": "First lecture video made entirely with StudyBoard. From here, almost one re-taught lesson a day",
+   "vi": "Video bài giảng đầu tiên làm hoàn toàn bằng StudyBoard. Từ đây gần như ngày nào cũng giảng lại một bài"
+  },
+  {
+   "date": "2026-08-27",
+   "subject": "Bishop",
+   "major": false,
+   "en": "Bishop chapter 3 done: linear regression, on to chapter 4",
+   "vi": "Bishop xong chương 3: hồi quy tuyến tính, sang chương 4"
+  },
+  {
+   "date": "2026-08-04",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 10: asymptotic efficiency of the MLE",
+   "vi": "Casella chương 10: hiệu quả tiệm cận của MLE"
+  },
+  {
+   "date": "2026-07-13",
+   "subject": "Bishop",
+   "major": false,
+   "en": "Bishop chapter 2 done: probability distributions, on to chapter 3",
+   "vi": "Bishop xong chương 2: các phân phối xác suất, sang chương 3"
+  },
+  {
+   "date": "2026-06-03",
+   "subject": "Bishop",
+   "major": true,
+   "en": "Bishop chapter 1 done",
+   "vi": "Bishop xong chương 1"
+  },
+  {
+   "date": "2026-05-09",
+   "subject": "Bishop",
+   "major": false,
+   "en": "Started re-reading Bishop from the start, slowly, section by section",
+   "vi": "Bắt đầu đọc lại Bishop từ đầu, đi chậm từng mục"
+  },
+  {
+   "date": "2026-04-09",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 8 done (hypothesis testing), chapter 9 started (interval estimation)",
+   "vi": "Casella xong chương 8 (kiểm định giả thuyết), bắt đầu chương 9 (ước lượng khoảng)"
+  },
+  {
+   "date": "2026-03-05",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 7 done: point estimation",
+   "vi": "Casella xong chương 7: ước lượng điểm"
+  },
+  {
+   "date": "2026-02-14",
+   "subject": "StudyBoard",
+   "major": false,
+   "en": "Started building StudyBoard with Claude Code",
+   "vi": "Bắt đầu làm StudyBoard cùng Claude Code"
+  },
+  {
+   "date": "2026-02-07",
+   "subject": "Nocedal",
+   "major": false,
+   "en": "Nocedal chapter 3 done: line search",
+   "vi": "Nocedal xong chương 3: tìm kiếm theo đường"
+  },
+  {
+   "date": "2025-12-27",
+   "subject": "MIT",
+   "major": false,
+   "en": "First MIT 18.06 review video on the channel",
+   "vi": "Video ôn MIT 18.06 đầu tiên lên kênh"
+  },
+  {
+   "date": "2025-12-10",
+   "subject": "StudyBoard",
+   "major": true,
+   "en": "First StudyBoard commit (building it with AI since 26/11)",
+   "vi": "Commit đầu tiên của StudyBoard (bắt đầu làm cùng AI từ 26/11)"
+  },
+  {
+   "date": "2025-12",
+   "subject": "Nocedal",
+   "major": false,
+   "en": "Started Nocedal, Numerical Optimization",
+   "vi": "Bắt đầu Nocedal, Numerical Optimization"
+  },
+  {
+   "date": "2025-10-21",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 3 done, on to chapter 4",
+   "vi": "Casella xong chương 3, sang chương 4"
+  },
+  {
+   "date": "2025-10-06",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 2 done",
+   "vi": "Casella xong chương 2"
+  },
+  {
+   "date": "2025-09-04",
+   "subject": "Optimization",
+   "major": false,
+   "en": "EE364a (convex optimization, Boyd) chapter 10 done",
+   "vi": "EE364a (tối ưu lồi, Boyd) xong chương 10"
+  },
+  {
+   "date": "2025-09",
+   "subject": "Stat 110",
+   "major": false,
+   "en": "Second full review of Stat 110",
+   "vi": "Ôn lại trọn Stat 110 lần hai"
+  },
+  {
+   "date": "2025-07-14",
+   "subject": "Casella",
+   "major": false,
+   "en": "Casella chapter 1 done",
+   "vi": "Casella xong chương 1"
+  },
+  {
+   "date": "2025-04-12",
+   "subject": "Optimization",
+   "major": false,
+   "en": "Started EE364a, convex optimization (Boyd)",
+   "vi": "Bắt đầu EE364a, tối ưu lồi (Boyd)"
+  },
+  {
+   "date": "2025-04-09",
+   "subject": "Casella",
+   "major": true,
+   "en": "Started Casella, Statistical Inference",
+   "vi": "Bắt đầu Casella, Statistical Inference"
+  },
+  {
+   "date": "2025-04-07",
+   "subject": "MIT",
+   "major": false,
+   "en": "Finished reviewing all 30 MIT 18.06 lectures",
+   "vi": "Ôn xong 30 bài MIT 18.06"
+  },
+  {
+   "date": "2025-03",
+   "subject": "MIT",
+   "major": false,
+   "en": "MIT 18.01 and 18.02 (single and multivariable calculus)",
+   "vi": "Học MIT 18.01 và 18.02 (giải tích một và nhiều biến)"
+  },
+  {
+   "date": "2025-02-24",
+   "subject": "Stat 110",
+   "major": true,
+   "en": "Finished all 30 Stat 110 lectures (probability, Harvard)",
+   "vi": "Xong 30 bài Stat 110 (xác suất, Harvard)"
+  },
+  {
+   "date": "2024-10-22",
+   "subject": "Stat 110",
+   "major": false,
+   "en": "Started Stat 110",
+   "vi": "Bắt đầu Stat 110"
+  },
+  {
+   "date": "2024-08-27",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "CS231n assignment 3 done (LSTM, transformer image captioning)",
+   "vi": "CS231n xong assignment 3 (LSTM, transformer chú thích ảnh)"
+  },
+  {
+   "date": "2024-08-25",
+   "subject": "Deep learning",
+   "major": true,
+   "en": "CS224n assignment 4: machine translation reaches BLEU 20",
+   "vi": "CS224n assignment 4: dịch máy đạt BLEU 20"
+  },
+  {
+   "date": "2024-08-08",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "CS231n assignment 2 CNN part done",
+   "vi": "CS231n xong phần CNN của assignment 2"
+  },
+  {
+   "date": "2024-07-31",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "CS224n assignment 2 done",
+   "vi": "CS224n xong assignment 2"
+  },
+  {
+   "date": "2024-06-20",
+   "subject": "MIT",
+   "major": true,
+   "en": "Started MIT 18.06 (linear algebra, Strang)",
+   "vi": "Bắt đầu MIT 18.06 (đại số tuyến tính, Strang)"
+  },
+  {
+   "date": "2024-01-21",
+   "subject": "Bishop",
+   "major": false,
+   "en": "First Bishop video: 1.1, polynomial curve fitting",
+   "vi": "Video Bishop đầu tiên: 1.1, khớp đường cong đa thức"
+  },
+  {
+   "date": "2023-11-26",
+   "subject": "Deep learning",
+   "major": true,
+   "en": "First video on the channel (NLP Specialization)",
+   "vi": "Video đầu tiên lên kênh (NLP Specialization)"
+  },
+  {
+   "date": "2023-11-20",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "CS231n assignment 1 done (KNN)",
+   "vi": "CS231n xong assignment 1 (KNN)"
+  },
+  {
+   "date": "2023-11-13",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "Started CS231n and CS224n",
+   "vi": "Bắt đầu CS231n và CS224n"
+  },
+  {
+   "date": "2023-07",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "Started ISL (Introduction to Statistical Learning)",
+   "vi": "Bắt đầu ISL (Introduction to Statistical Learning)"
+  },
+  {
+   "date": "2023-02-07",
+   "subject": "Deep learning",
+   "major": false,
+   "en": "Deep Learning Specialization course 1 done",
+   "vi": "Xong khóa 1 Deep Learning Specialization"
+  },
+  {
+   "date": "2023-01-28",
+   "subject": "Deep learning",
+   "major": true,
+   "en": "Finished the Machine Learning Specialization (Andrew Ng)",
+   "vi": "Xong Machine Learning Specialization (Andrew Ng)"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "subject": "CS229",
+     "text": "▶ Làm sao xây dựng hàm log-likelihood cho hồi quy softmax?",
+     "video": "https://youtu.be/q8S0m34G3FU"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 3: Làm sao suy ra hồi quy softmax từ GLM?",
+     "video": "https://youtu.be/9O2CBbR0PUU"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 3: Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?",
+     "video": "https://youtu.be/Y9o39MwRPgE"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 3: Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?",
+     "video": "https://youtu.be/Ix1nGyr6gm4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 PS1: Newton's method cho logistic regression: từ công thức đến code NumPy",
+     "video": "https://youtu.be/TxZgQQbUmhA"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 2: Làm sao dùng phương pháp Newton tối đa hoá hàm log-likelihood?",
+     "video": "https://youtu.be/u9ZkgPTCV8Y"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 PS1: Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?",
+     "video": "https://youtu.be/G3GpchlN0EI"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 2: Làm sao xây dựng hàm likelihood từ phân phối Bernoulli?",
+     "video": "https://youtu.be/2ggYVk3DoDo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.5: Tại sao không thể tích phân hoàn toàn theo alpha và beta?",
+     "video": "https://youtu.be/ycaqhgLsrg8"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.1: Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?",
+     "video": "https://youtu.be/rHKq8KZxzcw"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.3: Làm sao cập nhật vectơ g mà không cần ma trận Z?",
+     "video": "https://youtu.be/tXpG4aCe6wE"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 2: Tại sao hàm sigmoid xuất hiện tự nhiên trong logistic regression?",
+     "video": "https://youtu.be/sePt1jQv8pE"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 7.3: Vì sao chặn dưới Cramér-Rao có hệ số n khi mẫu i.i.d.?",
+     "video": "https://youtu.be/mmxIShXvbTU"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong video Cramér-Rao cho mẫu i.i.d. vì sao có hệ số n, kết thúc 16:26"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.3: Vì sao trị riêng chính là phương sai theo phương vectơ riêng?",
+     "video": "https://youtu.be/JFnEmNLS8qo"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.3: Vì sao đổi biến theo vectơ riêng làm các biến độc lập?",
+     "video": "https://youtu.be/hyT-_Ix70go"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.3: Làm sao cập nhật vector g mà không cần ma trận Z?",
+     "video": "https://youtu.be/KLadjw4g5PM"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.7.2: Dùng xấp xỉ Laplace để tính model evidence như thế nào?",
+     "video": "https://youtu.be/zN8OKJaXohE"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 1: Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?",
+     "video": "https://youtu.be/gmMGJ9dlX0A"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 1: Tại sao chiếu y lên không gian cột suy ra normal equation?",
+     "video": "https://youtu.be/joRr5-iQwSc"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.7.2: Tại sao tính model evidence phải tích phân qua trọng số w?",
+     "video": "https://youtu.be/FXZJdWvYTa4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 7.3: Làm sao chứng minh bất đẳng thức Cramér-Rao bằng Cauchy-Schwarz?",
+     "video": "https://youtu.be/-SLkW13UqYQ"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.3: Vì sao đường đồng mức Gaussian là hình elip theo eigenvector?",
+     "video": "https://youtu.be/EJiJJy2Vz2k"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.3: Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?",
+     "video": "https://youtu.be/B_vTvxb-xfg"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 16: Vì sao hình chiếu và giải tích cho cùng nghiệm least squares?",
+     "video": "https://youtu.be/c83yY6-ViMo"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.3: Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?",
+     "video": "https://youtu.be/3E3zto9T59Y"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.7.1: Vì sao tuyến tính hoá mạng quanh w_MAP để có phân phối dự đoán?",
+     "video": "https://youtu.be/0VPYiAh9Nic"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.3: Làm sao projected CG tìm x mà không cần ma trận Z?",
+     "video": "https://youtu.be/5bPRwGjoTIs"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06: Vì sao b ∈ C(A) thì Pb = b, b ⟂ C(A) thì Pb = 0, và I − P chiếu lên N(Aᵀ)?",
+     "video": "https://youtu.be/ZmxPWbZiJHs"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 1: Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?",
+     "video": "https://youtu.be/sqzGZXxg4dU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.7.1: Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?",
+     "video": "https://youtu.be/mHawPnU2Jlo"
+    },
+    {
+     "subject": "CS229",
+     "text": "▶ CS229 1: Tại sao cực tiểu tổng bình phương sai số tương đương MLE?",
+     "video": "https://youtu.be/9bqQuZJyQdk"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.1: Vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?",
+     "video": "https://youtu.be/6VEx9tZ_djo"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.1: Vì sao phương sai của Yn vô cùng mà phương sai tiệm cận bằng 1?",
+     "video": "https://youtu.be/lrqdnM_G9_Q"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.7.1: Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net",
+     "video": "https://youtu.be/Qg07gd_PD54"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.1: Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?",
+     "video": "https://youtu.be/bL84aeeNfUg"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 4.4: Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?",
+     "video": "https://youtu.be/3NWxyJ2ZEG8"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 4.4: Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]?",
+     "video": "https://youtu.be/OV40HUr1rCE"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.1: Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?",
+     "video": "https://youtu.be/poSnFMbZrPE"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.3: Làm sao dùng thuật toán CG giải hệ thu gọn của QP?",
+     "video": "https://youtu.be/tsJJKkj2SoU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.6: Làm sao tính phương sai có điều kiện s²(x) trong MDN?",
+     "video": "https://youtu.be/kpRtOrq1TBo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.6: How Do MDN Mixing Coefficients and Means Fit Multimodal Data?",
+     "video": "https://youtu.be/r-wInH289Eg"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.1: Vì sao trung bình mẫu là ước lượng nhất quán của theta?",
+     "video": "https://youtu.be/0VsNJwvCuyc"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 15: Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?",
+     "video": "https://youtu.be/PCZ6P7Jpni4"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.6: Làm sao tính đạo hàm hàm lỗi trong MDN?",
+     "video": "https://youtu.be/XF-PenyJ0TA"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.6: Tại sao giả định Gaussian thất bại trong bài toán ngược?",
+     "video": "https://youtu.be/aq29nFWtdRM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Thuật toán Preconditioned CG",
+     "video": "https://youtu.be/y32g58ig4uE"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Condition number đánh giá sai số conjugate gradient thế nào?",
+     "video": "https://youtu.be/h9LjOsBxP8s"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 12.3: Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?",
+     "video": "https://youtu.be/ep2pXPzn1IQ"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm?",
+     "video": "https://youtu.be/oXPpOjqmydk"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 15: Làm sao tìm ma trận chiếu lên không gian cột C(A)?",
+     "video": "https://youtu.be/GaugfLdPv3I"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 12.3: Vì sao MLE của Logistic Regression không tồn tại với extreme data?",
+     "video": "https://youtu.be/ciIfBvGwo9w"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06: Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?",
+     "video": "https://youtu.be/N3lyFCha--0"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Vì sao conjugate gradient chỉ mất r bước với r trị riêng?",
+     "video": "https://youtu.be/0ANvAfw43UE"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 12.3: Xây dựng likelihood của Logistics Regression như thế nào?",
+     "video": "https://youtu.be/c7g727RW818"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.7: Soft weight sharing tự động gom cụm trọng số thế nào?",
+     "video": "https://youtu.be/2aWLf4m1SxY"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop: Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7",
+     "video": "https://youtu.be/856zuU_VmJg"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?",
+     "video": "https://youtu.be/c6gBFtYkgSk"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 12.3.2 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.6: Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?",
+     "video": "https://youtu.be/YhqXLoQBBv4"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 12.3: Tham số alpha và beta trong logistic regression có ý nghĩa gì?",
+     "video": "https://youtu.be/5y9ZCdAOOfo"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 14: Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?",
+     "video": "https://youtu.be/gkxPk7hBGNE"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 14: Row space và null space có thể cùng là đường thẳng không?",
+     "video": "https://youtu.be/53VJU032wbM"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 12.3: Vì sao hồi quy logistic và tuyến tính đều là GLM?",
+     "video": "https://youtu.be/Ti80vUWcbrA"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Chứng minh theorem 5.3 (Conjugate Gradient)",
+     "video": "https://youtu.be/LqnLjjuFg2k"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Thuật toán 5.2 Practical Conjugate Gradient",
+     "video": "https://youtu.be/fuxN3Abpx2M"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 5.5.5 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.5: Vì sao data augmentation tương đương tangent propagation?",
+     "video": "https://youtu.be/g_7hFLLIgX4"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 5.5.3 xong, 5.5.4 đang học"
+    },
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 5.5.4 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 14: Tại sao row space và null space luôn trực giao với nhau?",
+     "video": "https://youtu.be/GomcsySSQCw"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.4: Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?",
+     "video": "https://youtu.be/Fu4hPTwO1bY"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Thuật toán CG sơ bộ.",
+     "video": "https://youtu.be/rdfTaWa_d8w"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.2: Tại sao early stopping lại tương đương với L2 regularization?",
+     "video": "https://youtu.be/3O0cMGRgNJk"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.5.3: Tại sao ma trận chuyển cơ sở là A = W⁻¹V?",
+     "video": "https://youtu.be/nL-1X9-G1rk"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?",
+     "video": "https://youtu.be/QpNTm5otibM"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.3: Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?",
+     "video": "https://youtu.be/K8f2yncHnxg"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.1: Hyperparameter của weight và bias định hình hàm số mạng thế nào?",
+     "video": "https://youtu.be/dgb3RYacT4g"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Vì sao ma trận SᵀAS là ma trận đường chéo?",
+     "video": "https://youtu.be/zYeJv7A0Hns"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.1: Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?",
+     "video": "https://youtu.be/y3SUVfjJbPc"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.1: Vì sao cần lambda riêng cho từng layer trong L2 regularization?",
+     "video": "https://youtu.be/fGd-ViSTpuo"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?",
+     "video": "https://youtu.be/LdqakqsyBRY"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?",
+     "video": "https://youtu.be/V3qSJFNY3HM"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5.1: Vì sao weight decay không nhất quán khi co giãn đầu vào?",
+     "video": "https://youtu.be/W_XXQCusF6Q"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5: Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?",
+     "video": "https://youtu.be/cpsMJoxEAms"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.5: Vì sao số node ẩn M chưa đủ quyết định test error?",
+     "video": "https://youtu.be/vsLY94KCVew"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 7.2: Tại sao hàm likelihood là hàm của theta chứ không phải x?",
+     "video": "https://youtu.be/iy-3owjYDYI"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?",
+     "video": "https://youtu.be/wgdR-pmFiBM"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 5.1: Tại sao các vectơ liên hợp luôn độc lập tuyến tính?",
+     "video": "https://youtu.be/dWWDrFxObGg"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4.5: Làm sao tính Hessian cho trọng số ở hai tầng khác nhau?",
+     "video": "https://youtu.be/psQkLoQpYdI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4.5: Làm sao tính chính xác ma trận Hessian theo các trọng số?",
+     "video": "https://youtu.be/-wqvroqdiWs"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 4.2: Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?",
+     "video": "https://youtu.be/PWkRReS5oM8"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4.2: Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?",
+     "video": "https://youtu.be/1qi4xJ1oBss"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4.2: Vì sao yn - tn có kỳ vọng bằng 0?",
+     "video": "https://youtu.be/xxcxiTXNEYo"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4.2: Điểm khác nhau giữa linear regression và neural network regression.",
+     "video": "https://youtu.be/GJojz_jbdoc"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.2: Làm sao dùng phương pháp null-space để giải hệ KKT?",
+     "video": "https://youtu.be/pia4HYygkUo"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4.2: Làm sao tính ma trận Hessian của hàm lỗi E theo W?",
+     "video": "https://youtu.be/uF2pBk9VPxg"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.4: Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?",
+     "video": "https://youtu.be/0ZCEjdG0CXs"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.3.4: Làm sao tính từng hàng ma trận Jacobian của y theo x?",
+     "video": "https://youtu.be/SamIRKfN5no"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.3.4: Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?",
+     "video": "https://youtu.be/oc3MeNvCth0"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.2: Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?",
+     "video": "https://youtu.be/otwKnGhj1vE"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?",
+     "video": "https://youtu.be/VUCJsx5AnYs"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.3.4: Tại sao công thức 5.71 chỉ là vi phân toàn phần?",
+     "video": "https://youtu.be/shn4HGB4mrQ"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.1: Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?",
+     "video": "https://youtu.be/bbf8qVhzBL8"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.1: Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?",
+     "video": "https://youtu.be/3p7bkNSwRJc"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 10: Tại sao ma trận khử E cho biết cơ sở Left Nullspace?",
+     "video": "https://youtu.be/x6hV9XYOkH8"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-31",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 10: Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?",
+     "video": "https://youtu.be/FGeUpJFwQFM"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 10: Vì sao các cột pivot của U xác định cơ sở cho C(A)?",
+     "video": "https://youtu.be/duV8R1iN4Ok"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.2: Schur-Complement Method",
+     "video": "https://youtu.be/4pAJlcx-stw"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.3.1: Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần? (3 phần)",
+     "video": "https://youtu.be/X3c2DARr8EM"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.3.3: Tại sao Backpropagation chỉ tốn O(W) còn Finite Difference tốn O(W^2)?",
+     "video": "https://youtu.be/vnhEb1jYjho"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.3.2: Cách Tính Đạo Hàm Backprop Trong Mạng 2 Layer Dùng Hàm Tanh?",
+     "video": "https://youtu.be/ynakCCSkgh0"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 4.6: Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?",
+     "video": "https://youtu.be/Aq3dsND50OA"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2.4: Làm sao SGD thoát khỏi local minima và điểm yên ngựa?",
+     "video": "https://youtu.be/NP2YnuUjMIU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2.4: Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?",
+     "video": "https://youtu.be/s0CUmjNqJO8"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.2: Tại sao Z^T G Z được gọi là Reduced Hessian?",
+     "video": "https://youtu.be/rqNag5i113c"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2.3: Vì sao Gradient giúp giảm số bước tính từ O(M³) xuống O(M²)?",
+     "video": "https://youtu.be/fdCQxx5mvnE"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2.2: Vì sao ma trận H xác định dương khi mọi λi dương?",
+     "video": "https://youtu.be/7BRVYlKSOGk"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Tại sao đạo hàm Softmax Cross-Entropy theo ak bằng yk - tk? (4 phần)",
+     "video": "https://youtu.be/x2nqrx_1N-g"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Tại sao hàm lỗi Multi-class có dạng -Σ tk ln yk?",
+     "video": "https://youtu.be/56_O8qpinzE"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: So sánh logistic regression và neural network",
+     "video": "https://youtu.be/_ny2GNFdhfo"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?",
+     "video": "https://youtu.be/kbQmbgK_CTY"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.1: Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.",
+     "video": "https://youtu.be/jg7rbTIx6Wk"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.1: Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.",
+     "video": "https://youtu.be/2u9U3nA1768"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal: Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.",
+     "video": "https://youtu.be/sNjOXBKz0YM"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Cách suy ra hàm Cross-Entropy Multi-Label từ phân phối Bernoulli?",
+     "video": "https://youtu.be/SCVs2NRRo7s"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Hàm Lỗi E(w) Ra Sao Khi Xác Suất Nhãn Sai Là ε?",
+     "video": "https://youtu.be/qBtQHf2RkQ4"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.3: Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.",
+     "video": "https://youtu.be/gpURGn0c_74"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.1: Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?",
+     "video": "https://youtu.be/TYA0HbfhlHQ"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Tại sao Binary Cross Entropy thực chất là Negative Log-Likelihood?",
+     "video": "https://youtu.be/KaRfsb0rGJA"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.3: Ôn lại tí xíu về Best Unbiased Estimator, có Variance nhỏ nhất",
+     "video": "https://youtu.be/0QxT5Qi1RfE"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Phép chiếu Gram Schmidt và QR factor",
+     "video": "https://youtu.be/JyhO5lX_IZQ"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?",
+     "video": "https://youtu.be/zjAzLlTsl44"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Cách suy ra công thức MLE của 1/β và ma trận Σ?",
+     "video": "https://youtu.be/COfLYidpH6w"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.3: Tại sao cực tiểu hóa RSS không cần giả định phân phối?",
+     "video": "https://youtu.be/V-6BNavEGgU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.2: Vì sao MLE trong Neural Network tương đương hàm Loss bình phương?",
+     "video": "https://youtu.be/LfNYAOHXklE"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.1: Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?",
+     "video": "https://youtu.be/ue09Y3gKJVI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.1: Vì sao M! × 2^M bộ trọng số lại cho cùng một mapping?",
+     "video": "https://youtu.be/OjExYWYwgbQ"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?",
+     "video": "https://youtu.be/zUdZtRFHlYg"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 5.1: Vì Sao Hidden Unit Trong Neural Network Chính Là Basis Function?",
+     "video": "https://youtu.be/t2-pF0WzwD0"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 4.5: Tại sao Var(X) bằng ax² + bx² từ hai biến Normal độc lập?",
+     "video": "https://youtu.be/6upP75ujeSM"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.3: Tại sao E[Y|X] = α + βx² vẫn là Linear Regression?",
+     "video": "https://youtu.be/26Q9kLHdbkc"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-17",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Vì sao x = Yb + ZxN trượt trên Null Space?",
+     "video": "https://youtu.be/V688_8gu1X4"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 10: Tại sao Left Nullspace vuông góc với Column Space?",
+     "video": "https://youtu.be/fdjo2Nbwk2E"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.3: Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?",
+     "video": "https://youtu.be/CsOAZYm9BHE"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.3: Tại sao hàm lỗi Sum of Squares lại viết bằng Trace?",
+     "video": "https://youtu.be/AvNmmtQ7ZiA"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.3: Tại sao Least Squares ước lượng xác suất P(C|x) ngoài (0, 1)?",
+     "video": "https://youtu.be/PN_OLQMByOU"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 9.2: Làm sao biến acceptance region A(θ0) thành confidence set C(X)?",
+     "video": "https://youtu.be/DwlKo2-RcYc"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại sao công thức E[Loss] 1.80 được suy ra từ LOTUS?",
+     "video": "https://youtu.be/Rdn5CyR1QgI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Vì sao K classes nên maximize P(correct) thay vì minimize P(mistake)?",
+     "video": "https://youtu.be/0DIv7EViwmk"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.1–2: Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?",
+     "video": "https://youtu.be/7zjlggrD-iQ"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Hai vector còn lại có là cơ sở của không gian nào?",
+     "video": "https://youtu.be/m3w2ZyvA8X8"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Tại sao Basis là tập vector \"không dư, không thiếu\"?",
+     "video": "https://youtu.be/WdqD4oyv45k"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Khi nào các vector v1,...,vl span một không gian vector?",
+     "video": "https://youtu.be/RlPbmEXWyTM"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Tại sao tập chứa vector không luôn phụ thuộc tuyến tính? (3 phần)",
+     "video": "https://youtu.be/GCwrn_86Gos"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Tại Sao Rank = n Thì Không Có Biến Tự Do?",
+     "video": "https://youtu.be/NrYt3dlnowY"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại sao Decision Boundary tối ưu phải nằm tại giao điểm x0?",
+     "video": "https://youtu.be/w2H10rAb_XM"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại sao f(x,C1) ≥ f(x,C2) giúp tối thiểu hóa p(mistake)?",
+     "video": "https://youtu.be/L_0FU59P6Ts"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Vì sao p(mistake) bằng tích phân f(C, x) trên Decision Regions?",
+     "video": "https://youtu.be/EdO4zFFBwpI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại Sao Phải Chọn Lớp Có Posterior p(Ck|x) Cao Nhất?",
+     "video": "https://youtu.be/cs2g9gIdUpU"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.1–2: Vì sao thống kê ANOVA với S²_p tuân theo phân phối t bậc N-k?",
+     "video": "https://youtu.be/ecVQI3CJzPc"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Vì sao 3 vector trong R² luôn phụ thuộc tuyến tính?",
+     "video": "https://youtu.be/ogUUI-lxqk0"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ MIT 18.06 Bài 9: Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?",
+     "video": "https://youtu.be/OpXy96ENApE"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5.2: Tại sao λ² = π/8 khi xấp xỉ Sigmoid bằng Probit?",
+     "video": "https://youtu.be/pqzGU1xMTGo"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?",
+     "video": "https://youtu.be/bn50Fk9l3-8"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?",
+     "video": "https://youtu.be/MRIIRaMOWAs"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Làm sao tìm hàm mật độ Student's t từ tỷ số U/√(V/p)?",
+     "video": "https://youtu.be/rrOrZFTeyVE"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)",
+     "video": "https://youtu.be/9RZ7m6mqCDc"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.5: Tại sao lại dùng wᵀx làm prediction trong Linear Regression?",
+     "video": "https://youtu.be/qpbXwm7Wsy8"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal",
+     "video": "https://youtu.be/ZqHWCkV8iG0"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Ôn nhanh location scale family.",
+     "video": "https://youtu.be/4QKRIw9ZxL8"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Tại sao (n-1)S²/σ² lại có phân phối Chi-Square χ²_{n-1}?",
+     "video": "https://youtu.be/V4s75gq78PI"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5.2: Vì sao X là normal thì Y = AX cũng vậy?",
+     "video": "https://youtu.be/8K6GOCshz9Q"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5.2: Vì sao X là normal thì Y = AX cũng vậy? (Learn with me)",
+     "video": "https://youtu.be/8da1j43ayzk"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Tại sao Z = [-B⁻¹N; I] là basis của Nullspace?",
+     "video": "https://youtu.be/-9nfMosuj58"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?",
+     "video": "https://youtu.be/63NedgBej6I"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5.2: Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?",
+     "video": "https://youtu.be/Zo8OaL3lIDI"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5.2: Vì Sao Tích Phân M Chiều σ(wᵀΦ) Tính Được Qua LOTUS?",
+     "video": "https://youtu.be/pYfey6Xqi14"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Section 4.5.2 Predictive Distribution — Pattern Recognition Machine Learning_C.Bishop",
+     "video": "https://youtu.be/ruY9I09-L0w"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 2.1: Làm sao tìm PDF của Y = X² từ hàm CDF?",
+     "video": "https://youtu.be/KRX39ibcBlE"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 4.5.1 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5: Derive Sn, covariance của xấp xỉ Laplace cho posterior của w (tiếp)",
+     "video": "https://youtu.be/BulxSUVG87E"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5: Derive Sn, covariance của xấp xỉ Laplace cho posterior của w",
+     "video": "https://youtu.be/g7UVXPc31tw"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 15.3: Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?",
+     "video": "https://youtu.be/Gl4aCDchTAs"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop: Làm sao dùng Laplace Approximation xấp xỉ Posterior trong Logistic Regression?",
+     "video": "https://youtu.be/BOlKZldjLic"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5: Tại sao hàm Sigmoid khiến Bayesian Logistic Regression bị intractable?",
+     "video": "https://youtu.be/qsnFuqhhQhI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.1: Tại sao dự đoán tối ưu với Squared Loss lại là E[t|x]?",
+     "video": "https://youtu.be/jg-WZOiNjuk"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.1: Tại sao E[t|x] là dự đoán tối ưu cho squared loss?",
+     "video": "https://youtu.be/_xIqFZNeKYE"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.1: Tại sao Basis Function giúp Linear Regression phi tuyến với input?",
+     "video": "https://youtu.be/N2py3U9LNrY"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4.1: Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?",
+     "video": "https://youtu.be/k8p6u6uWNU8"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4.1: Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?",
+     "video": "https://youtu.be/zhoOSzo1jv4"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.4: Giải thích model là gì và so sánh model theo Bayesian là sao?",
+     "video": "https://youtu.be/tycNSi6cf2E"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 5.3: Vì Sao Trung Bình Mẫu Có Phân Phối Chuẩn N(μ, σ²/n)?",
+     "video": "https://youtu.be/8oEGxDhqdME"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16.1: Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?",
+     "video": "https://youtu.be/SyvGCGAjrtQ"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 4.4.0 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4.1: Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?",
+     "video": "https://youtu.be/_IFymiaGRCQ"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4: Tại sao ma trận hiệp phương sai của xấp xỉ Laplace là A⁻¹?",
+     "video": "https://youtu.be/7rFrudmIrBk"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4: Tại sao xấp xỉ Laplace dùng ln f(z) thay vì f(z)?",
+     "video": "https://youtu.be/ksVOIrLv9qY"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 16: Vì sao phương sai danh mục đầu tư là xᵀGx?",
+     "video": "https://youtu.be/t6pKTKzIX_o"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.1–2: Vì sao Ȳi. có phân phối n(θi, σ²/ni) trong mô hình ANOVA?",
+     "video": "https://youtu.be/LLi-ShGm1AI"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4: Vì sao Taylor bậc hai của ln f(z) tạo ra Gaussian?",
+     "video": "https://youtu.be/0uDZAp4dJl4"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.4: Tại sao Posterior của Logistic Regression không còn là Gaussian?",
+     "video": "https://youtu.be/K9yDgHwWRc0"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.6: Vì sao đạo hàm hàm lỗi GLM luôn có dạng (yn - tn)Φn?",
+     "video": "https://youtu.be/K9QxrW2g1z4"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.6: Cách biến đổi hàm Log-Likelihood theo tham số η trong GLM?",
+     "video": "https://youtu.be/4_PShg7dBDo"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.6: Tại sao E[T|η] = -s d/dη ln g(η) trong Exponential Family?",
+     "video": "https://youtu.be/IGptJPe9ENw"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.4.1: Tại sao -∇ln g(η) lại bằng E[u(x)] trong Exponential Family?",
+     "video": "https://youtu.be/87DFX_8wgPE"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.9: Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?",
+     "video": "https://youtu.be/j85JoFMH0F0"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.5: Làm sao đưa xác suất gán nhãn sai ε vào P(T=1|a)?",
+     "video": "https://youtu.be/V6oCEsXYSxA"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.5: Vì sao Probit Regression nhạy cảm với Outlier hơn Logistic Regression?",
+     "video": "https://youtu.be/YrNpRZMgk-4"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 11.1–2: Làm sao đảo Acceptance Region A(θ) thành khoảng tin cậy C(X)?",
+     "video": "https://youtu.be/iyUvmtl4bpg"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 4.3.5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-29",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.4: Tại sao đạo hàm Cross-Entropy theo w_j bằng (y_nj - t_nj)Φ_n?",
+     "video": "https://youtu.be/SNbte9J7NL8"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.9: Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?",
+     "video": "https://youtu.be/PzLtTlIO-kE"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.4: Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?",
+     "video": "https://youtu.be/S4kORpAgTsQ"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.4: Tại sao đạo hàm Softmax ∂yk/∂aj lại bằng yk(Ikj - yj)?",
+     "video": "https://youtu.be/RfrcgvaQmgU"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-26",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.9: Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?",
+     "video": "https://youtu.be/qSrfcPuiA4k"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.9: Tại sao q(λ) ≤ f(x) trong định lý Weak Duality?",
+     "video": "https://youtu.be/GtOATZjDGQs"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-25",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.4: Tại sao Class Posterior lại là Softmax tuyến tính của feature Φ?",
+     "video": "https://youtu.be/-9YldVmpmPU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop: Vì sao xấp xỉ tuyến tính Sigmoid biến Logistic Regression thành Least Squares?",
+     "video": "https://youtu.be/qAxY0gbf8rM"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.9: Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?",
+     "video": "https://youtu.be/UGddFxbogXU"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.3: Vì sao nghiệm IRLS lại có dạng Weighted Least Squares?",
+     "video": "https://youtu.be/uW9swHIgaPw"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop: Tại sao Newton-Raphson trong Logistic Regression lại ra Weighted Least Squares?",
+     "video": "https://youtu.be/OefUwDAl93Q"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.3: Mẹo dùng vi phân vector tìm Hessian của Logistic Regression",
+     "video": "https://youtu.be/FZ8WIyEcWwk"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.3: Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?",
+     "video": "https://youtu.be/KQozp2d2dy8"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.3: Cách tự derive gradient và Hessian của hàm quadratic",
+     "video": "https://youtu.be/kI2yukn25aQ"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.4: Vì sao dùng √λ tốt hơn S cho khoảng tin cậy Poisson?",
+     "video": "https://youtu.be/qi2c2LvaefU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.3: Tại sao bước lặp Newton dùng xấp xỉ bậc hai cục bộ?",
+     "video": "https://youtu.be/yOm1k_DQ3K0"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.2: Tại sao MLE làm norm của W tiến ra vô cực?",
+     "video": "https://youtu.be/XzhGTA5AeNU"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.2: Learning with me: Maximum Likelihood on Linearly Separable Data",
+     "video": "https://youtu.be/LNW4K9FY_As"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.4: Tại sao nghịch đảo Score Test ra khoảng tin cậy cho p?",
+     "video": "https://youtu.be/UO_2KJVR6fY"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · 12.8 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.2: Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)? (4 phần)",
+     "video": "https://youtu.be/W4pQ_271eXE"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.2: Tại sao Cross-Entropy Loss thực chất là Negative Log-Likelihood?",
+     "video": "https://youtu.be/IJMvYy5NB-k"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 9.2: Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?",
+     "video": "https://youtu.be/OcJDysX87L0"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 9.2: Thế nào là point estimation, confidence interval và hypothesis testing",
+     "video": "https://youtu.be/nC7WkJULeTs"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Đảo ngược test statistic — Statistical Inference - Casella",
+     "video": "https://youtu.be/bMNUBVSulJA"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.8: Vì sao df/dε = -λ*||∇ci|| khi thay đổi ràng buộc ci(x)? (4 phần)",
+     "video": "https://youtu.be/6g2qIzX9yO0"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.5: Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?",
+     "video": "https://youtu.be/oS8uhtEOI9w"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "▶ Nocedal 12.8: Tại sao nhân tử Lagrange λ* = 0 khi ràng buộc không active?",
+     "video": "https://youtu.be/wy_PaBOEbnY"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.1: Vì Sao Basis Function ϕ(x) Biến Dữ Liệu Thành Linearly Separable? (4 phần)",
+     "video": "https://youtu.be/5kKAasvIeGI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.2: Tại sao Logistic Regression chỉ tốn M tham số thay vì M(M+5)/2+1?",
+     "video": "https://youtu.be/YN8gyl1HEAA"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3: Tại sao nên giả định trực tiếp f(C|x) thay vì ước lượng f(x|C)?",
+     "video": "https://youtu.be/OMWS53GIrUI"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.4: Tại sao Exponential Family với chung scale lại cho posterior tuyến tính?",
+     "video": "https://youtu.be/RPQ01Dl-qPk"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.4: Cách lập phương trình bậc hai tìm khoảng tin cậy Binomial Score?",
+     "video": "https://youtu.be/t5L8jQeG_nU"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.4: Vì sao họ Exponential với scale chung cho Log-odds tuyến tính?",
+     "video": "https://youtu.be/Ovmp-M7j5II"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.2: Vì sao Bishop gọi S1, S2 là covariance matrix?",
+     "video": "https://youtu.be/E55dfUAdwjE"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.4: Vì sao Naive Bayes giảm số tham số từ 2^D xuống D?",
+     "video": "https://youtu.be/jbPysqwE8nc"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.2: Vì sao ma trận hiệp phương sai chung Σ bằng S?",
+     "video": "https://youtu.be/2Dy41xan6xg"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.2: Tại sao ma trận hiệp phương sai MLE chung lại bằng S?",
+     "video": "https://youtu.be/STiYw1o_W1E"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.2.2: Tại sao nghiệm MLE của 𝜍1 lại chính là trung bình mẫu?",
+     "video": "https://youtu.be/ZI3dek5QaCc"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "▶ (Video thử nghiệm) Example 12.4 Tangent Cone Feasible Sequence — Numerical Optimization_J.Nocedal",
+     "video": "https://youtu.be/r2nkVla63AI"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 4.1.7 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.7: Tại sao không tối ưu Perceptron bằng số ca phân loại sai? (4 phần)",
+     "video": "https://youtu.be/PEL_sI4YGSg"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.4: Tại sao [h(θ̂) - h(θ)] / √Var^(h(θ̂)) hội tụ về N(0,1)?",
+     "video": "https://youtu.be/beyWo5KCi6c"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 4.1.6 xong"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · Xong 12.5"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Rank of Between-Class Scatter Matrix — Pattern Recognition Machine Learning_C.Bishop",
+     "video": "https://youtu.be/jWbH_J5ntNo"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 4.1.5 xong 4.1.6 đang học"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.5: Vì sao Least Squares lại cho cùng nghiệm w với Fisher Criterion?",
+     "video": "https://youtu.be/AxZbMJ3AD1E"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.4: Làm sao chọn threshold cho Fisher Discriminant nhờ CLT và MLE?",
+     "video": "https://youtu.be/fuo5lM8PyCk"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.3: Làm sao xây dựng Generalized Wald Test từ M-estimator?",
+     "video": "https://youtu.be/Z_OW_2fvLbE"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.4: Vì sao hướng tối ưu w của Fisher là Sw⁻¹(m2 - m1)?",
+     "video": "https://youtu.be/XWXHBKtAWK0"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ The Fisher Criterion — Pattern Recognition Machine Learning_C.Bishop",
+     "video": "https://youtu.be/M5JdD-e02Pc"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-05",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.3: Vì sao Least Squares phân loại kém do giả định Gaussian?",
+     "video": "https://youtu.be/TSv9sh-O1Os"
+    },
+    {
+     "subject": "Casella",
+     "text": "▶ Casella 10.3: Vì Sao Kỳ Vọng Của Score Statistic E_θ[S(θ)] Bằng 0?",
+     "video": "https://youtu.be/RBcsZYaHM-Q"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-04",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.3: Vì sao least squares phạt nặng dự đoán \"quá đúng\"? (4 phần)",
+     "video": "https://youtu.be/D1LgZ77Hxgs"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-27",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · Ex 3 + 4.0 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-15",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.5.0 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · 12.3 đang học, xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.3.1 xong"
+    },
+    {
+     "subject": "Casella",
+     "text": "Casella · 10.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.1.5 xong → xong 3.1"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.1.2 xong 3.1.3 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.1.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.0, 3.1.0 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-12",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.5.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · 10.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.5.0 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-02",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 3.2.9 xong ôn Casella Expo family"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-26",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.3.6 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-24",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.3.5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-20",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · 10.1 xong 10.2 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-19",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.3.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-17",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.3.0 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-06",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 2.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.6.1 xong chap 1 2.1 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.6.0 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-26",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.5.4 xong, 1.5.5 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-25",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.5.2 xong một phần cực khó"
+    },
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.5.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-23",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.5.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-22",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.2.6 xong, 1.3 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-20",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.2.5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-14",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.2.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-09",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "Bishop · 1.1 xong"
+    },
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · 7.2 xong. 8.1 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-04",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06 (Bài 8 - P2): 4 Trường Hợp Của Hạng (Rank) & Ma Trận Nghịch Đảo",
+     "video": "https://youtu.be/mplsWvZ8LMs"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 9.3.1 gần xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-28",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · 7.1 gần xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-26",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 9.2.4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-24",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06 (Bài 8): Giải Hệ Ax = b, Ma Trận Mở Rộng & Hạng (Rank)",
+     "video": "https://youtu.be/uxDNGegrMX8"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 9.2.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-15",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 9.2.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-06",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 8.3.3 xong"
+    },
+    {
+     "subject": "Casella",
+     "text": "Casella · 8.3.4 xong, xong chap 😎"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-27",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 8.3.2 xong 8.3.3 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-13",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06 (Bài 7): Khử Gauss, Null Space & Special Solutions",
+     "video": "https://youtu.be/NppRIT_w4vY"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-10",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "CvxOpt: xong review Lec 5"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-08",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · 8.2.2 Bayes test xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-07",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong 8.2.1"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-05",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong Chap 7, bắt đầu Chap 8"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-03",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Gần xong 7.3.4 Loss function optimality"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-27",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong 7.3.3"
+    },
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06: Column Space, Null Space & Độc lập tuyến tính",
+     "video": "https://youtu.be/LladqW17lss"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-19",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Cramer Rao,.xong 7.3.2"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-18",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "CvxOpt: ôn : ôn xong Chap 2"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-16",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · Xong 4.1 Dogleg method, 2D subspace minimization"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-14",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Gần xong 7.3.1 MSE"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-12",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Gần xong 7.3.1 MSE"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-11",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Gần xong 7.3.1 MSE"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-10",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06: PA=LU, Ma trận A^T A, Tại sao Subspace phải chứa 0?",
+     "video": "https://youtu.be/FlTLGriLhOA"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-09",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Chapter 7 Gần xong 7.2 MLE"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-07",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · Xong Chap 3"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-04",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong Bayes Estimator"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-28",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06: A=LU, Tại sao L là Tam giác dưới, Tại sao O(n^3)",
+     "video": "https://youtu.be/uoGJq3PREXg"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-19",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong 6.2"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-18",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong 6.2"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-17",
+   "items": [
+    {
+     "subject": "Nocedal",
+     "text": "Nocedal · Ôn xong"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-15",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06: Ma trận Nghịch đảo, Khử Gauss",
+     "video": "https://youtu.be/RDBPRq4ccjU"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-05",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06: 4 Góc Nhìn Nhân Ma Trận & Ma trận Hạng 1 (Rank-1)",
+     "video": "https://youtu.be/6X1GNJN_PlY"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "▶ Review Đại Số Tuyến Tính MIT 18.06: Từ Row Picture đến Column Picture",
+     "video": "https://youtu.be/v2pDiYo2KXA"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-15",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Xong 4.6"
+    },
+    {
+     "subject": "Optimization",
+     "text": "Algorithms for Optimization: xong Chap 3"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-28",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Chap 4: 4.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-21",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Chap 3.4 xong 3.5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-06",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Chap 2 xong 2.4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-04",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Casella Chap 2: 2.4 xong 2.3 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-30",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Casella Chap 2: 2.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-27",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 20 xong Lec 21 xong Lec 22 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-25",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 17 xong Lec 18 xong Lec 19xong Tổng hợp toàn bộ note từ bài 1"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-24",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: ~0.75 ôn Lec 18 xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 11: 11.5.1 xong 11.5.2"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 16 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-22",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 15 xong Lec 16"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: ~3.5 ôn Lec 15 xong Lec 16 xong Lec 17 xong Lec 18 đang học"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 7 xong Lec 8xong"
+    },
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn 1.6 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-21",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 11: 11.5.1 xong 11.5.2 xong 11.5.3 xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 14 xong Lec 15 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-20",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 9: 9.6.5 xong 9.7.2: đang học"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-19",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 9: 9.6.4 xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 9: 9.6.5 xong 9.7.1: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 13 xong Lec 14 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-18",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 9: 9.6.3 xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 11 xong lec 12 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-17",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 10 xong Lec 11 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-16",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 9 xong Lec 10 đang học"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-15",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a Chap 11: 11.1 xong 11.2 đang học Appendix A đang học"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.S096: ôn Lec 4 P1 xong Lec 4 P2 xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 1,2 xong"
+    },
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn 1.1 xong 1.2.1 xong 1.2.2 xong 1.2.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-14",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn Lec 3 xong Lec 4 xong Lec 5 xong Lec 6 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-13",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Appendix A A.3.3 xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 11: 11.4 11.4.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-12",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn 1.3 xong 1.4 xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 11: 11.3 11.3.4 đang học xong 11.3"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-11",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 11: 11.3 11.3.2 xong 11.3.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-10",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a Chap 11: 11.2 11.2.2 xong 11.3 11.3.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-09",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a Chap 11: 11.2 11.2.1 xong 11.2.2 đang học"
+    },
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn 1.2.4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-04",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: xong chap 10"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-03",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Chap 10.4.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-02",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Appendix: C.4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-08-26",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Reading chapter 10: xong 10.3.4"
+    }
+   ]
+  },
+  {
+   "date": "2025-08-15",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.S096 Lec 4 Part 1 Xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Reading chapter 9 xong 9.5"
+    }
+   ]
+  },
+  {
+   "date": "2025-08-14",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Reading chapter 9: xong 9.4.1"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.S096 Lec 4 Gần xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-07-16",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 10: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-07-03",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.S096 Lec 7 P2: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-07-02",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 8 + Reading books: xong Lec 8"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-27",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 7: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-26",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 6 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-25",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 3 xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 4 xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-17",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Reading 2.1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-15",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn sách Casella: 1.1, 1.2.1 xong, 1.2.2 F"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-14",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Lec 9: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-13",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Reading xong 4.2.4, 4.2.5"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-12",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn lec 8: xong, xong lec 8"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-11",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn lec 5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-30",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn và xong Lec 8"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-29",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · I: Lec 7: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-27",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 7: xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 8: bắt đầu"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-22",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · I: Lec 7: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-20",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 7: xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 8: bắt đầu"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-19",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · I: xong lec 5"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-18",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 6: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-16",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · I: Lec 6: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-14",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 22 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-11",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: ôn Lec 12, 13 xong"
+    },
+    {
+     "subject": "Casella",
+     "text": "Casella · Reading Casella: xong chap 1"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-10",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a ôn Lec 4: xong"
+    },
+    {
+     "subject": "Optimization",
+     "text": "EE364a Tiếp tục Lec 4: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: ôn Lec 11 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-09",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a ôn Lec 3 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: ôn Lec 9, 10 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-08",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: ôn lec 5: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: ôn lec 6: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-07",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn lec 3: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-06",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 29: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-03",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 27 xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 28: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-01",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: Reading xong Chap 7 SVD"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-30",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Ôn lec 4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-27",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: ôn Lec 1: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-26",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 26: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-25",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Lec 4: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-22",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 3: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-19",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn bài 15: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-18",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Lec 3: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 25: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn bài 14: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-16",
+   "items": [
+    {
+     "subject": "Optimization",
+     "text": "EE364a: Lec 2: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-15",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Lec 2: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn bài 13: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-12",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 19: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-11",
+   "items": [
+    {
+     "subject": "Casella",
+     "text": "Casella · Lec 1: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 24: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-10",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 17: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 23: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.065: ôn Lec 1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-09",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn bài 11: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn bài 12: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 16: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-08",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 15: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 22: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-07",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 29: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 14: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-06",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 28 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-05",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 26 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 27 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-04",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 20: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 21: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-03",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 25 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-02",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01 Lec 13: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 19: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 23, 24: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-31",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 11: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 18: Double integral để phục vụ cho review STAT110: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-29",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01 Lec 11: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01 Lec 12: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 18: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02Review Lec 11: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-28",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 17: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-27",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01 Lec 10: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01 ôn lec 5: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 16: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-26",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 9: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 8, 9, 10 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 21, 22: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-25",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 19, 20: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: Học tiếp lec 3 bữa tạm dừng đợi review 1806: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: Lec 7 lecture bị skip: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-24",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 18: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 5: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 15: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-23",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 3: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 4: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 5: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-22",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 14: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-21",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.01: Lec 2: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 16, 17: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: Lec 8: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-20",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 12: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 13: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 17, 18 review để phần liên quan đến lec 13 của Stat110 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-19",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 13, 14, 15: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 11: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-18",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 10, 11, 12: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 10: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 5: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-17",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 4: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06: ôn lec 5, 6, 7, 8, 9: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 9: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-16",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06 ôn lec 1: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06 ôn lec 2: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06 ôn lec 3: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06 ôn lec 4: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 8: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 3: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-15",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 6: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 7: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: ôn lec 2: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06 ôn lec 30: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-14",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 4: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Ôn lec 5: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-11",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 22: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-08",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 21: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-07",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 20: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-05",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 18: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 19: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-03",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 12: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-01",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 17: - xong bỏ qua phần nói về moment quán tính vì có thể quay lại sau"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-28",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 16: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-27",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 14: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 15: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-24",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 30: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 8: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-20",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 10: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-18",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.02: lec 9: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-11",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 29: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-10",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 28: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 19: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-09",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 27: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 28: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-08",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 25: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 26: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-07",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 24: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-05",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 21: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 22: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-04",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 20: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 18: xong stat110: lec 19"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-01",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 17: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-31",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 16: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-30",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 14 xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 15: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-29",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 13: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-27",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 12: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-25",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 11: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-24",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 9: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 10: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-23",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 8: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-22",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1802: lec 5: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 7: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1801 lec 1: xong'"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-21",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 3: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-20",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit18065: lec 4: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit18065: lec 5: xong"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 6: xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 5.1.5 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1802: lec 1 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit18065: lec 2: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit18065: lec 3: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-18",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 5: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: bắt đầu chap 7"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-16",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: review chapter 2 bắt đầu lecture series"
+    },
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 4: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 5.2 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1802: lec 3: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-12",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Lec 2: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-11",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 review lec 33: xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 5.1.4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-10",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 reading 6.2 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit18065: lec 1: xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 5.1.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-08",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 5.1.1 xong 5.1.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-06",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 lec 32: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806 lec 34 final: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 31: xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-04",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 review lec 28 xong"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-03",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 review lec 24 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806 review lec 25 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806 review lec 26 xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806 review lec 27 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 lec 33: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-28",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 29: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 30: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-27",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 28: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-26",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 27: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-23",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 24b: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-20",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 24: xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 5: xong câu b i"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-19",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 23: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-17",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 22: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-16",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 21: xong run 5kms"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-15",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 20: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-14",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 18: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 19: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-13",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 17: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-12",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 16: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-10",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806: lec 15:xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-08",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Assignment 5 xong 1a"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-07",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: Lec 14: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-29",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06 lec 13: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-25",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Lec 14: xong bắt đầu Lec 15"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-21",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: xong 4.7.3"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "ISL: xong 4.7.6"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-20",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06 lec 12: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.S096: L1P1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 4.7.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-16",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 4.6.3 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 4.6.2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-13",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: lec 12: xong"
+    },
+    {
+     "subject": "MIT",
+     "text": "18.06 lec 11: xong lec 12"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-09",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Tiếp tục assignment 4: xong c ii"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-06",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: lec 10: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-02",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Tiếp tục assignment 4: xong c i"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-31",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Lec 11: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-28",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: lec 10: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-22",
+   "items": [
+    {
+     "subject": "Stat 110",
+     "text": "Stat 110 · Xong lec 1"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-21",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL ôn chapter 4 xong 4.4.2"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Lec 10: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-15",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: Lec 8: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-14",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: Bắt đầu bài 8"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-12",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Lec 9: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-11",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06: Bắt đầu bài 8"
+    }
+   ]
+  },
+  {
+   "date": "2024-09-02",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: lecture x transformer: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: lecture 11: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-27",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 3: image captioning transformer xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-25",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 4 NML: xong 1g: training reach test BLEU score 20 > 18"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-24",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 4 NML : xong 1d: encoder, xong 1e: decoder"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 4 NML : xong 1f: step, xong 1g"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 3 LSTM captioning: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: lecture 10 rnn xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-18",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "18.06 xong lec 6"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-16",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n assignment 3 xong 2e"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 3 xong 2c, 2d"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806 xong lecture 5"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-14",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: xong lecture note dependency parser"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 3 xong 2a"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: xong lecture 9"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-08",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: convnet batchorm backward, layernorm forward, layernorm backward -> xong convnet"
+    },
+    {
+     "subject": "MIT",
+     "text": "Mit1806: xong lecture 4"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-07",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: convnet: batchnorm forward xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-06",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: convnet: xong backward pooling, xong implementing 3 layers convnet"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-05",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: convnet: xong forward/backward conv layer, forward pooling"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 2 bắt đầu implementing word2vec"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-04",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: xong 4.4.2 + 4.4.3"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-02",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: lecture note conv layer: xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-31",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 2 xong assignment 2"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-30",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 2 bắt đầu implementing word2vec"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 4.4.1 xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 2 xong e, f, g, h i"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-27",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 4.4.0 xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: assignment 2 xong a, b, c, d"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-26",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: 4.3.5 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-25",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: batchnorm & layernorm: xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: dropout xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-23",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: reading paper batchnorm: xong part 1"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: batchnorm: xong forward & backward"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2 - xong Fully Connected NN, bắt đầu Batch Norm"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-21",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: assignment 2: fully-connecter nn - xong implement fully connected model"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-20",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit 18.06: xong lec 3"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-16",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit18.06 xong lec 2, lec3 16 mins"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-09",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture note: Data Preprocessing",
+     "video": "https://youtu.be/xL2eYGvuqj4"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-08",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: lecture note 7 p2 - weight initialization xong video"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-03",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chap 3 Finished",
+     "video": "https://youtu.be/gy3rKQivNoE"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture note: Data Preprocessing",
+     "video": "https://youtu.be/RDy6ULiC5Wc"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-15",
+   "items": [
+    {
+     "subject": "MIT",
+     "text": "Mit1806 lecture 1 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-04",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning - Yoshua Bengio et al. - C2.7 Eigendecomposition",
+     "video": "https://youtu.be/1Ulb1oUbB9I"
+    }
+   ]
+  },
+  {
+   "date": "2024-05-27",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Confusion Matrix",
+     "video": "https://youtu.be/-3fg1cLE_6g"
+    }
+   ]
+  },
+  {
+   "date": "2024-05-24",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: chapter 3 lab + làm video: xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.6 - Lab",
+     "video": "https://youtu.be/Ve8_aLBNwJk"
+    }
+   ]
+  },
+  {
+   "date": "2024-05-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ 4 khóa học NLP Specialization - Coursera DeepLearning.ai C1W3: Word Space Model P1",
+     "video": "https://youtu.be/bIZUjRBsNC8"
+    }
+   ]
+  },
+  {
+   "date": "2024-05-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: lecture note NN Part 2 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-14",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Understand Deep Learning - Simon J. Prince - Chapter 3 Shallow Neural Network",
+     "video": "https://youtu.be/ZqjS90OG8Go"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-06",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP with Transformers - C2 - Text Classification: Training a Text Classifier",
+     "video": "https://youtu.be/t_YTCEBQh-M"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-05",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture 6 Training Neural Network P2",
+     "video": "https://youtu.be/JFeOs_FPKJ8"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-04",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Học ML với ChatGPT - Linear Regression",
+     "video": "https://youtu.be/9of5vXwwRiI"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-02",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Yoshua Bengio et al. - C5.6 Bayesian Statistics",
+     "video": "https://youtu.be/GC5CLuFdjS4"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-31",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Understand Deep Learning - Simon J. Prince - Chapter 2 Supervised Learning",
+     "video": "https://youtu.be/xMbqaoiuuTg"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-30",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 6: Vanishing/Exploding Gradient & LSTM",
+     "video": "https://youtu.be/c8lgfOYz-1Q"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chapter 3 Part 1",
+     "video": "https://youtu.be/5XTJih9hVfU"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 6: Training Recurrent Neural Network",
+     "video": "https://youtu.be/3nff9GdPDVE"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-27",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n xong lecture 6"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-25",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Yoshua Bengio et al. -  Norms & Special Kinds of Matrices & Vectors",
+     "video": "https://youtu.be/qrt3YySdCSE"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-23",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.2.1: Mật độ xác suất là gì, vì sao nó lớn hơn 1 được?",
+     "video": "https://youtu.be/jv2fLCYzMzQ"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Understand Deep Learning - Simon J. Prince - Chapter 1: Introduction",
+     "video": "https://youtu.be/SzDsodODxTA"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning Specialization. Course 1 Week 3 Review: Logistic Regression",
+     "video": "https://youtu.be/8Kkemh2EzpY"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.5 - Comparison of Linear Regression & KNN",
+     "video": "https://youtu.be/KLyesgjj_nA"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture 6 Training Neural Network P2",
+     "video": "https://youtu.be/aD93oHv6H3s"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-16",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL xong 3.5"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-14",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 5 - Recurrent Neural Network",
+     "video": "https://youtu.be/sy26JBszLkc"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-13",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.4 - The Marketing Plan",
+     "video": "https://youtu.be/VEykDcV5gzs"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture 6 Training Neural Network P1",
+     "video": "https://youtu.be/zxsvi4H-y0M"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-08",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning with Pytorch & Scikit-Learn Chapter 3: Logistic Regression",
+     "video": "https://youtu.be/dJg5d2BIeRg"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-04",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ machine learning & deep learning, một vài chia sẻ về cách học.",
+     "video": "https://youtu.be/ze1PulkTu6c"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-03",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n Lecture 5 xong"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP with Transformers - C3 - Transformer Anatomy - Transformer Architecture (P1)",
+     "video": "https://youtu.be/_hL7Vv38SCg"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-29",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chapter 2 Finish",
+     "video": "https://youtu.be/_rw4nHtWYLk"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-26",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.2: Vì sao học máy phải bắt đầu bằng lý thuyết xác suất?",
+     "video": "https://youtu.be/w2ZJGcOOoH8"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-23",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Yoshua Bengio et al. - C2.4 Linear Dependence & Span",
+     "video": "https://youtu.be/-Voxir7MWjY"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Yoshua Bengio et al. - C5.5.1 Conditional Log-likelihood & MSE...",
+     "video": "https://youtu.be/flznRRPu0zo"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Yoshua Bengio et al. - C5.5 Maximum Likelihood Estimation",
+     "video": "https://youtu.be/VzvDXbjtt8o"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-20",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.3 - Other considerations in Regression..",
+     "video": "https://youtu.be/p9Wc_8dbDf8"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL xong 3.3"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-18",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 4 - Syntactic & Dependency Parsing",
+     "video": "https://youtu.be/OhE5dS2pwdc"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-16",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n: Lecture 4 xong"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning Specialization. Course 1 Week 2 Review: Multi-variable Regression",
+     "video": "https://youtu.be/nC_9soZVtfA"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-13",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ 5 khóa học ML for Medicine Specialization. C1 - ML for Medical Prognosis Review P1",
+     "video": "https://youtu.be/8j8-3uJofbw"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-12",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture note: Neural Network P1",
+     "video": "https://youtu.be/CA1zZUsiH4c"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-06",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville - C2 Linear Algebra",
+     "video": "https://youtu.be/6KqzIDlPdGg"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.2.2 - Some Important Questions",
+     "video": "https://youtu.be/Cm8_OcyUosQ"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning with Pytorch & Scikit-Learn Chapter 2: Adaptive Linear Neuron",
+     "video": "https://youtu.be/9eBqz4eVjx0"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-05",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chapter 2 Part 2",
+     "video": "https://youtu.be/q_BSsAlP05k"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-01",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP with Transformers - C2 - Text Classification: Training a Text Classifier",
+     "video": "https://youtu.be/Zv2iTJvVxk0"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-30",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville - C5.4.5 Consistency",
+     "video": "https://youtu.be/8cQ1o7c4RTU"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-29",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville - C5.4.3 Variances & SE",
+     "video": "https://youtu.be/uUzwpTg2cXM"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chapter 2 Part 1",
+     "video": "https://youtu.be/I-k-6YaCO-U"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-27",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning Specialization. Coursera C1 - Week 1 Review: Regression Model",
+     "video": "https://youtu.be/goKgdoY_BMs"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Assignment 1 - Softmax Part 3",
+     "video": "https://youtu.be/N6ZZ1VpPOAo"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Assignment 1 - Softmax Part 1",
+     "video": "https://youtu.be/JjMiFvb1x9Y"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Assignment 1 - Softmax Part 2",
+     "video": "https://youtu.be/_VRqe9rZ9CE"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-24",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL: xong 3.2.2"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-23",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n xong lecture note #3 Backprop + Part 2 Video"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.2.1 - Estimating Multiple Regression Coeff",
+     "video": "https://youtu.be/JJUdcNQujBE"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture note - Backpropation (P2)",
+     "video": "https://youtu.be/RmbaFaNd7RI"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision. Lecture 5: ConvNet (P2)",
+     "video": "https://youtu.be/c_RxpF7rhlM"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n xong lecture 5 video P2"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning with Pytorch & Scikit-Learn Chapter 1: Learn from data",
+     "video": "https://youtu.be/RBq9i_BdbZA"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Machine Learning with Pytorch & Scikit-Learn Chapter 2: Perceptron",
+     "video": "https://youtu.be/onoCY6tyuVM"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-21",
+   "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 1.1: Đường cong đa thức nào mới đúng, và vì sao khớp quá thì hỏng?",
+     "video": "https://youtu.be/OlCYkbbgatc"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n xong lecture 5"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision. Lecture 5: ConvNet (P1)",
+     "video": "https://youtu.be/kgz74n8fTZc"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-18",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Cafe & AI: Deep learning, nó là sao?",
+     "video": "https://youtu.be/II-3UWOGS24"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ISL xong 1.3.1 + Video"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.1.3 - Assessing The Accuracy of Models",
+     "video": "https://youtu.be/iXezlqLW-r4"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ 5 khóa học Deep Learning Specialization. Coursera Course 3 - Review",
+     "video": "https://youtu.be/bHg9BupE4Ag"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-16",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ 4 khóa học NLP Specialization, Coursera C1 Week 2 Review - Naive Bayes Classifier",
+     "video": "https://youtu.be/fe2HSHsh1wQ"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning - Yoshua Bengio - Chapter 1: Introduction - What's Deep Learning P2",
+     "video": "https://youtu.be/pe4-G_bd6ck"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP with Transformers - C2 - Text Classification: The Dataset & Tokenization",
+     "video": "https://youtu.be/U5nAvonMFQ8"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-13",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chapter 1 Part 2",
+     "video": "https://youtu.be/oDUOBZ9l50Q"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-12",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture note - Backpropation (P1)",
+     "video": "https://youtu.be/UXGyS6tVZCs"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-10",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision. Note: Backpropagation",
+     "video": "https://youtu.be/XLwBcPSWtwA"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-09",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning - Yoshua Bengio - Chapter 1: Introduction - What's Deep Learning",
+     "video": "https://youtu.be/iAzXVWiSnok"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-07",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Cafe & AI 2: Chat GPT, mô hình ngôn ngữ lớn nó là sao?",
+     "video": "https://youtu.be/IBVT-oxrvk0"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Cafe & AI 1: Máy nó học như thế nào?",
+     "video": "https://youtu.be/pa1EOfLd6fY"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. Chapter 1 Part 1",
+     "video": "https://youtu.be/h5f0vS_lKic"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-06",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 3 - Backprop & Neural Network (Part 2)",
+     "video": "https://youtu.be/hqi4LZZQvtQ"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-05",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS224n xong Lecture 3 + Video Part 2"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 3 - Backprop & Neural Network (Part 1)",
+     "video": "https://youtu.be/_QQlcsUW_9w"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-04",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning 3.1.2 - Assessing Coefficients's Accuracy",
+     "video": "https://youtu.be/UxzYuZhdCMY"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture 1 & 2 KNN, Linear Classifier",
+     "video": "https://youtu.be/9Nmwk4RBigg"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Note: Optimization & Stochastic GD",
+     "video": "https://youtu.be/1okOVt_jlBI"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ 4 khóa học NLP Specialization - Coursera - Course 1 Week 1 - Logistic Regression",
+     "video": "https://youtu.be/8eNHkhZeWuY"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-03",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: xong 2 video Lecture 1+2, Note"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP with Transformers - C1 - Hugging Face Transfomers",
+     "video": "https://youtu.be/6KpDJX2yYSQ"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-02",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville -C5.4 Point Estimator & Bias",
+     "video": "https://youtu.be/yGRalJPcFA8"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-30",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Lecture 4 Neural Network",
+     "video": "https://youtu.be/TzmtLE4pC_A"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-29",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n: xong lecture 4 + xong video"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS109 Probability for Computer Scientist - Lecture 1: Counting",
+     "video": "https://youtu.be/9HOr1VLP-3Q"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning Chapter 3.1 - Estimating the Coefficients",
+     "video": "https://youtu.be/lldoVRvCVlU"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-25",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ 5 khóa học Deep Learning Specialization. Coursera Course 2 - Review",
+     "video": "https://youtu.be/5QDTASr7Y7U"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-24",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Yoshua Bengio - C5.3 Hyperparameters & Validation set",
+     "video": "https://youtu.be/o4JhGKG68dc"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-23",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP with Transformers - C1 - Encoder Decoder,  Attentions, Transfer Learning",
+     "video": "https://youtu.be/GEFCJTKe9-A"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 2 - Glove, Evaluation & Training",
+     "video": "https://youtu.be/WQbs1YNj07o"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture 1 - Intro & Word Vectors",
+     "video": "https://youtu.be/vfLCBHGMBqY"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-20",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Assignment 1 - SVM Part 2",
+     "video": "https://youtu.be/NfX_1v0HsZc"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ 5 khóa học ML for Medicine Specialization. C1 - ML for Medical Diagnosis Review",
+     "video": "https://youtu.be/-kMZMzXwxJ0"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision - Assignment 1 - SVM Part 1",
+     "video": "https://youtu.be/M-K6CMItBhs"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-18",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning Chapter 2.2.2 - The Classification Setting",
+     "video": "https://youtu.be/OfQD4YH2djI"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville -C5.2.2 Regularization",
+     "video": "https://youtu.be/KIEEwq5sSeI"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville -C5.2.1 The No Free Lunch Theorem",
+     "video": "https://youtu.be/1fPfbP4BJQE"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶  Introduction to Statistical Learning Chapter 2.2.2 - The Bias-Variance Trade-Off",
+     "video": "https://youtu.be/9FUCQG7yHic"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-14",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow. A.Geron - Review",
+     "video": "https://youtu.be/hEAydvujMwE"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Stanford - Assignment 1 Part 1",
+     "video": "https://youtu.be/YUD8GuMQxck"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-13",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶  Introduction to Statistical Learning Chapter 2.1 What's statistical learning",
+     "video": "https://youtu.be/phgAVqOtnJc"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-12",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ 5 khóa học Deep Learning Specialization. Course 1- Review",
+     "video": "https://youtu.be/ls-Nkqx5xYE"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ 4 khóa học NLP Specialization - Coursera DeepLearning.ai C1W1: Supervise ML",
+     "video": "https://youtu.be/5RnuOBWAxag"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS224n - NLP with Deep Learning - Lecture Note1:  Introduction & Word2Vec",
+     "video": "https://youtu.be/1JDX_Y8zn1E"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Deep Learning Y.Bengio I.Goodfellow A.Courville - Chapter 5.2 Learning algorithm",
+     "video": "https://youtu.be/Gtf1vKFjqps"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ 4 khóa học NLP Specialization C1W1 - Lab1 NL Preprocessing",
+     "video": "https://youtu.be/BF2CP5Iuhpw"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Introduction to Statistical Learning Chapter 2.2.1 Measuring the Quality of Fit",
+     "video": "https://youtu.be/OB7FKP4935A"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ CS231n - Deep Learning for Computer Vision. Note: Linear classification, SVM,",
+     "video": "https://youtu.be/lRf8XyByJtY"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-03",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ NLP C1W1Lab1 NL Preprocessing",
+     "video": "https://youtu.be/-JobVm4j2fU"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-02",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n CV: xong Lecture 3"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-29",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hướng dẫn tự học trọn bộ 4 khóa NLP Specialization. C1W1 Preprocessing",
+     "video": "https://youtu.be/kc3j87gr8Gc"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-27",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hướng dẫn tự học trọn bộ 4 khóa NLP Specialization. C1W1: Negative & Positive frequencies",
+     "video": "https://youtu.be/gJ2W71lP0Ro"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hướng dẫn tự học trọn bộ 4 khóa NLP Specialization. C1W1: Feature extraction with frequencies",
+     "video": "https://youtu.be/vbo091VbqLw"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-26",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hướng dẫn tự học trọn bộ 4 khóa NLP Specialization. C1/W1: Supervised Learning & Sentiment Analysis",
+     "video": "https://youtu.be/ayPxZ7ty160"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hướng dẫn tự học trọn bộ 4 khóa NLP Specialization. C1/W1 -  Vài chia sẻ mở đầu",
+     "video": "https://youtu.be/lgaTnj4Gpbc"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "▶ Hướng dẫn tự học trọn bộ 4 khóa NLP Specialization. C1W1 - Vocabulary & Feature Extractions",
+     "video": "https://youtu.be/_qvxKhVPJmQ"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-20",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "CS231n CV: xong Assignment 1"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong lab BERT loss, bắt đầu C4W4"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-18",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong PA C4W3"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-14",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong 2 Lab HuggingFace"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-01",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong PA C4W2"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong week2 lectures"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: C4W1 PA xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-19",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: ôn week 1 Course 4 + xong quiz"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-12",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "Ôn PA DLSPEC: C5W2 PA2 Emojifier : xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-11",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "Ôn PA DLSPEC: C5W2 PA1: Word embedding xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-10",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "Ôn PA DLSPEC & MLSpec: ôn Xong PA2 C5W1"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-09",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "Ôn PA DLSPEC & MLSpec: ôn Xong PA2 C5W1"
+    }
+   ]
+  },
+  {
+   "date": "2023-08-03",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: PA xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-31",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: ôn W4. xong Quiz"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-22",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: P.A NER xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-15",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: P.A xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-14",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong quiz"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-06",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong P.A"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-01",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: ôn all & xong Quiz, P.A: xong"
+    }
+   ]
+  },
+  {
+   "date": "2023-06-26",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: bắt đầu course 3: NLP with Sequence model, NN for Sentiment Analysis, Trax"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-26",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: Viterbi Backpass. xong week lectures"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-20",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: xong P.A Week 1"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: xong lecture slide MED II"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-13",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: xong PA get certificate"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-10",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: xong lecture slide W4"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-09",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "DLSpec: ôn xong C2W2 lecture"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-08",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: bắt đầu week 4"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-06",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "DLSpec: ôn C2 W1 xong W1"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-01",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: bắt đầu week 3..Word by Word"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "NLP bắt đầu week 3"
+    }
+   ]
+  },
+  {
+   "date": "2023-04-30",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "DLSpec: ôn xong C5W1 + C4W1: Xong lecture slide + qua 1 ít P.A"
+    }
+   ]
+  },
+  {
+   "date": "2023-04-29",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLP: xong Quiz xong C2W1 Assignment"
+    }
+   ]
+  },
+  {
+   "date": "2023-04-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "DLSpec: ôn C5W1 Xong Assignment thứ 2"
+    }
+   ]
+  },
+  {
+   "date": "2023-04-20",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "NLPSpec: xong Preprocessing lab"
+    },
+    {
+     "subject": "Deep learning",
+     "text": "DLSpec: bắt đầu ôn BackProp: C5W1: GRU"
+    }
+   ]
+  },
+  {
+   "date": "2023-04-17",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "DLSpec: Xong Transformer network: Q&A"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-09",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "Ôn ML Specialization Decisions tree: xong Optional lab : Tree ensemble"
+    }
+   ]
+  },
+  {
+   "date": "2023-01-28",
+   "items": [
+    {
+     "subject": "Deep learning",
+     "text": "ML Specialization: xong"
+    }
+   ]
+  }
+ ]
+}
