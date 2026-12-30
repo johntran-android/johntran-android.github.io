@@ -113,6 +113,343 @@
    }
   ]
  },
+ "foundations": [
+  {
+   "book": "Bishop, Pattern Recognition and Machine Learning",
+   "lectures_page": "https://studyboard.app/lectures/#y3o8ofk",
+   "videos": 145,
+   "chapters": [
+    {
+     "chapter": 1,
+     "title": "Introduction",
+     "status": "done",
+     "videos": 11
+    },
+    {
+     "chapter": 2,
+     "title": "Probability Distributions",
+     "status": "done",
+     "videos": 12
+    },
+    {
+     "chapter": 3,
+     "title": "Linear Models for Regression",
+     "status": "done",
+     "videos": 8
+    },
+    {
+     "chapter": 4,
+     "title": "Linear Models for Classification",
+     "status": "done",
+     "videos": 62
+    },
+    {
+     "chapter": 5,
+     "title": "Neural Networks",
+     "status": "now",
+     "videos": 52
+    },
+    {
+     "chapter": 6,
+     "title": "Kernel Methods",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 7,
+     "title": "Sparse Kernel Machines",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 8,
+     "title": "Graphical Models",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 9,
+     "title": "Mixture Models and EM",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 10,
+     "title": "Approximate Inference",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 11,
+     "title": "Sampling Methods",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 12,
+     "title": "Continuous Latent Variables",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 13,
+     "title": "Sequential Data",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 14,
+     "title": "Combining Models",
+     "status": "no record",
+     "videos": 0
+    }
+   ]
+  },
+  {
+   "book": "Casella & Berger, Statistical Inference",
+   "lectures_page": "https://studyboard.app/lectures/#knsupyj",
+   "videos": 47,
+   "chapters": [
+    {
+     "chapter": 1,
+     "title": "Probability Theory",
+     "status": "done",
+     "videos": 0
+    },
+    {
+     "chapter": 2,
+     "title": "Transformations and Expectations",
+     "status": "done",
+     "videos": 1
+    },
+    {
+     "chapter": 3,
+     "title": "Common Families of Distributions",
+     "status": "done",
+     "videos": 0
+    },
+    {
+     "chapter": 4,
+     "title": "Multiple Random Variables",
+     "status": "done",
+     "videos": 5
+    },
+    {
+     "chapter": 5,
+     "title": "Properties of a Random Sample",
+     "status": "done",
+     "videos": 7
+    },
+    {
+     "chapter": 6,
+     "title": "Principles of Data Reduction",
+     "status": "done",
+     "videos": 0
+    },
+    {
+     "chapter": 7,
+     "title": "Point Estimation",
+     "status": "done",
+     "videos": 3
+    },
+    {
+     "chapter": 8,
+     "title": "Hypothesis Testing",
+     "status": "done",
+     "videos": 0
+    },
+    {
+     "chapter": 9,
+     "title": "Interval Estimation",
+     "status": "done",
+     "videos": 3
+    },
+    {
+     "chapter": 10,
+     "title": "Asymptotic Evaluations",
+     "status": "done",
+     "videos": 12
+    },
+    {
+     "chapter": 11,
+     "title": "Analysis of Variance and Regression",
+     "status": "done",
+     "videos": 11
+    },
+    {
+     "chapter": 12,
+     "title": "Regression Models",
+     "status": "now",
+     "videos": 5
+    }
+   ]
+  },
+  {
+   "book": "Nocedal & Wright, Numerical Optimization",
+   "lectures_page": "https://studyboard.app/lectures/#1g19y5q",
+   "videos": 45,
+   "chapters": [
+    {
+     "chapter": 1,
+     "title": "Introduction",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 2,
+     "title": "Fundamentals of Unconstrained Optimization",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 3,
+     "title": "Line Search Methods",
+     "status": "done",
+     "videos": 0
+    },
+    {
+     "chapter": 4,
+     "title": "Trust-Region Methods",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 5,
+     "title": "Conjugate Gradient Methods",
+     "status": "done",
+     "videos": 14
+    },
+    {
+     "chapter": 6,
+     "title": "Quasi-Newton Methods",
+     "status": "partly",
+     "videos": 0
+    },
+    {
+     "chapter": 7,
+     "title": "Large-Scale Unconstrained Optimization",
+     "status": "partly",
+     "videos": 0
+    },
+    {
+     "chapter": 8,
+     "title": "Calculating Derivatives",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 9,
+     "title": "Derivative-Free Optimization",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 10,
+     "title": "Least-Squares Problems",
+     "status": "partly",
+     "videos": 0
+    },
+    {
+     "chapter": 11,
+     "title": "Nonlinear Equations",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 12,
+     "title": "Theory of Constrained Optimization",
+     "status": "done",
+     "videos": 9
+    },
+    {
+     "chapter": 13,
+     "title": "Linear Programming: The Simplex Method",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 14,
+     "title": "Linear Programming: Interior-Point Methods",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 15,
+     "title": "Fundamentals of Algorithms for Nonlinear Constrained Optimization",
+     "status": "partly",
+     "videos": 7
+    },
+    {
+     "chapter": 16,
+     "title": "Quadratic Programming",
+     "status": "now",
+     "videos": 14
+    },
+    {
+     "chapter": 17,
+     "title": "Penalty and Augmented Lagrangian Methods",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 18,
+     "title": "Sequential Quadratic Programming",
+     "status": "no record",
+     "videos": 0
+    },
+    {
+     "chapter": 19,
+     "title": "Interior-Point Methods for Nonlinear Programming",
+     "status": "no record",
+     "videos": 0
+    }
+   ]
+  },
+  {
+   "book": "MIT 18.06, Linear Algebra (Strang)",
+   "lectures_page": "https://studyboard.app/lectures/#i3vngzu",
+   "videos": 20,
+   "note": "Studied from 06/2024, all 30 lectures reviewed (04/2025). Review videos: lessons 1–10 and 14–16."
+  },
+  {
+   "book": "Harvard Stat 110, Probability",
+   "lectures_page": null,
+   "videos": 0,
+   "note": "30 lectures done (02/2025), full second review (09/2025). No videos yet."
+  }
+ ],
+ "cs336_plan": [
+  {
+   "assignment": "A1",
+   "topic": "Basics: BPE tokenizer, transformer from scratch, training",
+   "when": "Q2 2027",
+   "constraint": "runs on a Mac"
+  },
+  {
+   "assignment": "A2",
+   "topic": "Systems: GPU, FlashAttention, distributed training",
+   "when": "Q2 2027",
+   "constraint": "needs a rented NVIDIA GPU"
+  },
+  {
+   "assignment": "A3",
+   "topic": "Scaling laws: predicting big runs from small ones",
+   "when": "Q3 2027",
+   "constraint": "self-hosted training (the API is for enrolled students)"
+  },
+  {
+   "assignment": "A4",
+   "topic": "Data: filtering and deduplicating web data",
+   "when": "Q3 2027",
+   "constraint": "uses the smaller offline subset for outsiders"
+  },
+  {
+   "assignment": "A5",
+   "topic": "Post-training: SFT, reinforcement learning",
+   "when": "Q3 2027",
+   "constraint": "needs a rented NVIDIA GPU"
+  }
+ ],
  "next": [
   {
    "course": "Stanford CS336 (language models from scratch)",
