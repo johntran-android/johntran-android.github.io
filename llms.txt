@@ -10,7 +10,7 @@
 ## Fundamentals studied
 - Covered: MIT 18.01, 18.02, 18.06 (Strang), 18.S096 matrix calculus; Harvard STAT 110; Casella & Berger ch. 1-11; Bishop PRML ch. 1-4; Boyd & Vandenberghe convex optimization (EE364A); Stanford EE263; Andrew Ng ML + Deep Learning Specializations; Stanford CS231n, CS224n; NLP Specialization.
 - Studying now: Stanford CS229 (since 9 Dec 2026: chapter 3 of 14, Problem Set 1 part 2 of 5). Alongside: Bishop PRML ch. 5 (neural networks), Nocedal & Wright (numerical optimization), Casella & Berger ch. 12.
-- Next: Stanford CS336 (language models from scratch) in 2027 Q2-Q3, then a small project with an eval set in Q4. Goal for end of 2027: full CS229 + CS336 video series and at least 2 projects.
+- Next: Stanford CS336 (language models from scratch) in 2027 Q2-Q3, then the main project: a language model built from scratch (own tokenizer, Transformer, training, evaluation) with a live demo, late 2027. Goal for end of 2027: full CS229 + CS336 video series and at least 2 projects.
 - "Covered" means core material worked through, not a claim of mastery.
 
 ## Journey (updated nightly)

@@ -7,7 +7,7 @@
   "site": "https://johntran-android.github.io/"
  },
  "updated": "2026-12-31",
- "goal_2027": "Full CS229 + CS336 video series and at least 2 projects with an eval set.",
+ "goal_2027": "Full CS229 + CS336 video series and at least 2 projects; the main one is a language model built from scratch.",
  "now": {
   "course": "Stanford CS229",
   "since": "2026-12-09",
@@ -458,8 +458,8 @@
    "when": "2027-Q2..Q3"
   },
   {
-   "project": "small project with a 50-100 question eval set",
-   "when": "2027-Q4"
+   "project": "main project: a language model built from scratch (own tokenizer, Transformer, training, evaluation), with a live demo",
+   "when": "after CS336, late 2027"
   }
  ],
  "stats": {
