@@ -796,6 +796,11 @@
    "date": "2026-12-31",
    "items": [
     {
+     "subject": "Bishop",
+     "text": "▶ Làm sao chứng minh μ là kỳ vọng và Σ là ma trận hiệp phương sai của Gaussian?",
+     "video": "https://youtu.be/_2zhOfLpscY"
+    },
+    {
      "subject": "CS229",
      "text": "▶ Làm sao xây dựng hàm log-likelihood cho hồi quy softmax?",
      "video": "https://youtu.be/q8S0m34G3FU"
