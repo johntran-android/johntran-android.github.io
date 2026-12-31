@@ -41,7 +41,9 @@
     "status": "now",
     "videos": [
      "https://youtu.be/Ix1nGyr6gm4",
-     "https://youtu.be/Y9o39MwRPgE"
+     "https://youtu.be/Y9o39MwRPgE",
+     "https://youtu.be/9O2CBbR0PUU",
+     "https://youtu.be/q8S0m34G3FU"
     ]
    },
    {
@@ -117,7 +119,7 @@
   {
    "book": "Bishop, Pattern Recognition and Machine Learning",
    "lectures_page": "https://studyboard.app/lectures/#y3o8ofk",
-   "videos": 145,
+   "videos": 146,
    "chapters": [
     {
      "chapter": 1,
@@ -129,7 +131,7 @@
      "chapter": 2,
      "title": "Probability Distributions",
      "status": "done",
-     "videos": 12
+     "videos": 13
     },
     {
      "chapter": 3,
@@ -791,13 +793,18 @@
  ],
  "days": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "items": [
     {
      "subject": "CS229",
      "text": "▶ Làm sao xây dựng hàm log-likelihood cho hồi quy softmax?",
      "video": "https://youtu.be/q8S0m34G3FU"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
     {
      "subject": "CS229",
      "text": "▶ CS229 3: Làm sao suy ra hồi quy softmax từ GLM?",
@@ -946,16 +953,6 @@
      "subject": "Bishop",
      "text": "▶ Bishop 5.7.2: Tại sao tính model evidence phải tích phân qua trọng số w?",
      "video": "https://youtu.be/FXZJdWvYTa4"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "items": [
-    {
-     "subject": "Casella",
-     "text": "▶ Casella 7.3: Làm sao chứng minh bất đẳng thức Cramér-Rao bằng Cauchy-Schwarz?",
-     "video": "https://youtu.be/-SLkW13UqYQ"
     }
    ]
   },
@@ -1326,16 +1323,6 @@
    ]
   },
   {
-   "date": "2026-11-17",
-   "items": [
-    {
-     "subject": "Nocedal",
-     "text": "▶ Nocedal 5.1: Thuật toán CG sơ bộ.",
-     "video": "https://youtu.be/rdfTaWa_d8w"
-    }
-   ]
-  },
-  {
    "date": "2026-11-16",
    "items": [
     {
@@ -1627,11 +1614,16 @@
      "subject": "Nocedal",
      "text": "▶ Nocedal 16.2: Tại sao Z^T G Z được gọi là Reduced Hessian?",
      "video": "https://youtu.be/rqNag5i113c"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "items": [
     {
      "subject": "Bishop",
-     "text": "▶ Bishop 5.2.3: Vì sao Gradient giúp giảm số bước tính từ O(M³) xuống O(M²)?",
-     "video": "https://youtu.be/fdCQxx5mvnE"
+     "text": "▶ Bishop 5.2.2: Vì sao ma trận H xác định dương khi mọi λi dương? (3 phần)",
+     "video": "https://youtu.be/7BRVYlKSOGk"
     }
    ]
   },
