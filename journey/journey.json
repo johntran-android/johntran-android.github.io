@@ -6,7 +6,7 @@
   "youtube": "https://www.youtube.com/@huongdantuhoctrituenhantao",
   "site": "https://johntran-android.github.io/"
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "goal_2027": "Full CS229 + CS336 video series and at least 2 projects with an eval set.",
  "now": {
   "course": "Stanford CS229",
@@ -461,8 +461,8 @@
   }
  ],
  "stats": {
-  "lesson_videos_on_channel": 403,
-  "cs229_videos": 13,
+  "lesson_videos_on_channel": 404,
+  "cs229_videos": 14,
   "study_journal_since": "2022-09-19"
  },
  "milestones": [
@@ -983,9 +983,9 @@
      "video": "https://youtu.be/c83yY6-ViMo"
     },
     {
-     "subject": "Bishop",
-     "text": "▶ Bishop 2.3: Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?",
-     "video": "https://youtu.be/3E3zto9T59Y"
+     "subject": "CS229",
+     "text": "▶ CS229 1: Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?",
+     "video": "https://youtu.be/7CkjGmaO5UA"
     }
    ]
   },
@@ -1332,17 +1332,17 @@
      "subject": "Nocedal",
      "text": "▶ Nocedal 5.1: Thuật toán CG sơ bộ.",
      "video": "https://youtu.be/rdfTaWa_d8w"
-    },
-    {
-     "subject": "Bishop",
-     "text": "▶ Bishop 5.5.2: Tại sao early stopping lại tương đương với L2 regularization?",
-     "video": "https://youtu.be/3O0cMGRgNJk"
     }
    ]
   },
   {
    "date": "2026-11-16",
    "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 3.5.3: Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?",
+     "video": "https://youtu.be/xjTMaLGPvWY"
+    },
     {
      "subject": "Bishop",
      "text": "▶ Bishop 3.5.3: Tại sao ma trận chuyển cơ sở là A = W⁻¹V?",
@@ -1636,22 +1636,17 @@
    ]
   },
   {
-   "date": "2026-10-28",
-   "items": [
-    {
-     "subject": "Bishop",
-     "text": "▶ Bishop 5.2.2: Vì sao ma trận H xác định dương khi mọi λi dương?",
-     "video": "https://youtu.be/7BRVYlKSOGk"
-    }
-   ]
-  },
-  {
    "date": "2026-10-25",
    "items": [
     {
      "subject": "Bishop",
      "text": "▶ Bishop 5.2: Tại sao đạo hàm Softmax Cross-Entropy theo ak bằng yk - tk? (4 phần)",
      "video": "https://youtu.be/x2nqrx_1N-g"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 2.1: Cách tính Var(X) = μ(1-μ) của phân phối Bernoulli bằng LOTUS?",
+     "video": "https://youtu.be/92V18SjUb00"
     }
    ]
   },
@@ -1917,11 +1912,16 @@
      "subject": "MIT",
      "text": "▶ MIT 18.06 Bài 9: Vì sao 3 vector trong R² luôn phụ thuộc tuyến tính?",
      "video": "https://youtu.be/ogUUI-lxqk0"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "items": [
     {
-     "subject": "MIT",
-     "text": "▶ MIT 18.06 Bài 9: Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?",
-     "video": "https://youtu.be/OpXy96ENApE"
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.5.2: Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?",
+     "video": "https://youtu.be/qOrOKM71YhI"
     }
    ]
   },
@@ -2210,11 +2210,6 @@
      "subject": "Bishop",
      "text": "▶ Bishop 4.3.5: Vì sao Probit Regression nhạy cảm với Outlier hơn Logistic Regression?",
      "video": "https://youtu.be/YrNpRZMgk-4"
-    },
-    {
-     "subject": "Casella",
-     "text": "▶ Casella 11.1–2: Làm sao đảo Acceptance Region A(θ) thành khoảng tin cậy C(X)?",
-     "video": "https://youtu.be/iyUvmtl4bpg"
     }
    ]
   },
@@ -2224,6 +2219,11 @@
     {
      "subject": "Bishop",
      "text": "Bishop · 4.3.5 xong"
+    },
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.3.4: Tại sao ma trận Hessian Multiclass gồm các block M×M?",
+     "video": "https://youtu.be/Sz2QRKW9wLA"
     }
    ]
   },
@@ -2568,17 +2568,17 @@
      "subject": "Bishop",
      "text": "▶ Bishop 4.1.4: Vì sao hướng tối ưu w của Fisher là Sw⁻¹(m2 - m1)?",
      "video": "https://youtu.be/XWXHBKtAWK0"
-    },
-    {
-     "subject": "Bishop",
-     "text": "▶ The Fisher Criterion — Pattern Recognition Machine Learning_C.Bishop",
-     "video": "https://youtu.be/M5JdD-e02Pc"
     }
    ]
   },
   {
    "date": "2026-09-05",
    "items": [
+    {
+     "subject": "Bishop",
+     "text": "▶ Bishop 4.1.4: Tại sao vectơ chiếu w phải song song với đường nối hai tâm?",
+     "video": "https://youtu.be/9rn2c18KCbI"
+    },
     {
      "subject": "Bishop",
      "text": "▶ Bishop 4.1.3: Vì sao Least Squares phân loại kém do giả định Gaussian?",
