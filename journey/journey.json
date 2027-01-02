@@ -6,7 +6,7 @@
   "youtube": "https://www.youtube.com/@huongdantuhoctrituenhantao",
   "site": "https://johntran-android.github.io/"
  },
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "goal_2027": "Full CS229 + CS336 video series and at least 2 projects; the main one is a language model built from scratch.",
  "now": {
   "course": "Stanford CS229",
@@ -1319,11 +1319,6 @@
      "subject": "MIT",
      "text": "▶ MIT 18.06 Bài 14: Tại sao row space và null space luôn trực giao với nhau?",
      "video": "https://youtu.be/GomcsySSQCw"
-    },
-    {
-     "subject": "Bishop",
-     "text": "▶ Bishop 5.5.4: Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?",
-     "video": "https://youtu.be/Fu4hPTwO1bY"
     }
    ]
   },
@@ -1614,11 +1609,6 @@
      "subject": "Bishop",
      "text": "▶ Bishop 5.2.4: Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?",
      "video": "https://youtu.be/s0CUmjNqJO8"
-    },
-    {
-     "subject": "Nocedal",
-     "text": "▶ Nocedal 16.2: Tại sao Z^T G Z được gọi là Reduced Hessian?",
-     "video": "https://youtu.be/rqNag5i113c"
     }
    ]
   },
@@ -1904,11 +1894,6 @@
      "subject": "Casella",
      "text": "▶ Casella 11.1–2: Vì sao thống kê ANOVA với S²_p tuân theo phân phối t bậc N-k?",
      "video": "https://youtu.be/ecVQI3CJzPc"
-    },
-    {
-     "subject": "MIT",
-     "text": "▶ MIT 18.06 Bài 9: Vì sao 3 vector trong R² luôn phụ thuộc tuyến tính?",
-     "video": "https://youtu.be/ogUUI-lxqk0"
     }
    ]
   },
@@ -2120,13 +2105,13 @@
     },
     {
      "subject": "Bishop",
-     "text": "▶ Bishop 4.4.1: Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?",
-     "video": "https://youtu.be/_IFymiaGRCQ"
+     "text": "▶ Bishop 4.4: Tại sao ma trận hiệp phương sai của xấp xỉ Laplace là A⁻¹? (4 phần)",
+     "video": "https://youtu.be/7rFrudmIrBk"
     },
     {
      "subject": "Bishop",
-     "text": "▶ Bishop 4.4: Tại sao ma trận hiệp phương sai của xấp xỉ Laplace là A⁻¹?",
-     "video": "https://youtu.be/7rFrudmIrBk"
+     "text": "▶ Bishop 4.4.1: Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?",
+     "video": "https://youtu.be/_IFymiaGRCQ"
     },
     {
      "subject": "Bishop",
